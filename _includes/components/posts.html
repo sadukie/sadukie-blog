@@ -10,8 +10,8 @@
         {% endif %}
         <div class="card">    
             <a href="{{domain}}{{ post.url }}">{{ post.title }}</a><br />({{ post.date | date: "%Y-%m-%d" }})<br />
-            {% if post.featuredImage %}
-                <a href="{{domain}}{{ post.url }}"><img src="{{site.url}}{{post.featuredImage }}" alt="" /></a>
+            {% if post.image and post.image != site.logo %}
+                <a href="{{domain}}{{ post.url }}"><img src="{{site.url}}{{post.image }}" alt="" /></a>
             {% endif %}
 
         </div>

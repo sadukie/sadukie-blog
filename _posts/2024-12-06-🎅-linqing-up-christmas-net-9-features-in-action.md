@@ -1,5 +1,6 @@
 ---
 title: "🎅 LINQing Up Christmas: .NET 9 Features in Action"
+description: "A holiday-themed C# Advent tour of the new LINQ methods in .NET 9 - Index, CountBy, and AggregateBy - with Santa, his reindeer, and his toy inventory."
 permalink: "/2024/12/06/🎅-linqing-up-christmas-net-9-features-in-action"
 tags: dotnet-9 cs-advent LINQ
 ---

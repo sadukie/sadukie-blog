@@ -1,7 +1,8 @@
 ---
 title: "CodeMash 2022 Recap - Sessions Day 1"
+description: "Sadukie's takeaways from day 1 of CodeMash 2022 sessions, including dark UX patterns and the four POUR principles of web accessibility."
 tags: conferences community
-featuredImage: /assets/images/categories/community.png
+image: /assets/images/categories/community.png
 ---
 
 These are the sessions that I caught on the first day of sessions at CodeMash 2022.

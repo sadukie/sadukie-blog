@@ -4,7 +4,7 @@ author: sadukie
 date: "2026-02-09T08:13:50.000Z"
 description: "Ever struggle in changing between programming languages? Realizing their styles really are different? Sadukie explores her experience with these."
 tags: careers
-featuredImage: /assets/images/goals-for-2026/goals.png
+image: /assets/images/goals-for-2026/goals.png
 ---
 
 I don't like the idea of managing different personas.

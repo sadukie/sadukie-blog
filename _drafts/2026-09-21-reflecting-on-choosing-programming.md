@@ -4,7 +4,7 @@ author: sadukie
 date: "2026-09-21T08:13:50.000Z"
 description: "After volunteering at a band show and talking with fellow band parents, I look back at the decisions I made in walking away from music and following programming."
 tags: careers
-featuredImage: /assets/images/categories/community.png
+image: /assets/images/categories/community.png
 ---
 
 This weekend, I had the privilege of volunteering in the concession stand at the Stow Band Show! I figured that I could volunteer to help there since I don't have a kid playing in the show yet - not for a couple years. It was great to see how they run the concession stand, how we cheer for all the bands, and how excited the kids were about the band show. This band kid remembers that excitement.

@@ -1,6 +1,13 @@
-<h2 class="post-title">{{ page.title }}</h2>
-<small>{{page.date | date: "%B %-d, %Y"}}</small>
-{% if page.tags %}
+<h1 class="post-title">{{ page.title }}</h1>
+{%- assign post_author = site.data.authors[page.author] | default: site.author -%}
+<small>
+  By <a href="{{ '/about-me/' | relative_url }}" rel="author">{{ post_author.name }}</a>
+  &middot; <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time>
+  {%- if page.last_modified_at %}
+  &middot; Updated <time datetime="{{ page.last_modified_at | date_to_xmlschema }}">{{ page.last_modified_at | date: "%B %-d, %Y" }}</time>
+  {%- endif %}
+</small>
+{% if page.tags and page.tags.size > 0 %}
   <br /><small>Tags: </small>
   {% for tag in page.tags %}
     <small>{{ tag }}{% unless forloop.last %}, {% endunless %}</small>

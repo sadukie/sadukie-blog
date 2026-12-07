@@ -4,7 +4,7 @@ author: sadukie
 date: "2026-11-11T08:13:50.000Z"
 description: "This year, Sadukie's honorariums are going towards Vets Who Code, an organization that gives veterans and military spouses training in software engineering. Learn more about the group!"
 tags: community
-featuredImage: /assets/images/categories/community.png
+image: /assets/images/categories/community.png
 ---
 
 To all of you who've served in our military, thank you for your service. 🙏🏻

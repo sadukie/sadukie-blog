@@ -1,5 +1,6 @@
 ---
 title:  "Getting Back to My Roots"
+description: "Sadukie fell in love with programming through HTML. In 2025, she's getting back to her front-end roots with HTML, CSS, JavaScript, HTMX, Tailwind, and web components."
 tag: careers
 ---
 

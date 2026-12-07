@@ -4,7 +4,7 @@ author: sadukie
 date: "2026-07-12T08:13:50.000Z"
 description: "Without emotional safety, you will not get fully authentic representation. Emotional safety is an underlying part of being able to build a supportive, inclusive community."
 tags: community culture
-featuredImage: /assets/images/categories/community.png
+image: /assets/images/categories/community.png
 ---
 
 We often talk about physical safety - locks, alarms, awareness. But there's another kind of safety that's just as vital, one that underpins our ability to truly be - emotional safety. It's the feeling of knowing you can be vulnerable, honest, and authentic without fear of judgment, dismissal, or harm. And when it's shattered? The impact is profound.

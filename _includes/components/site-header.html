@@ -1,8 +1,17 @@
+{%- comment -%}
+  Only the home page uses the site title as its <h1>; every other page
+  gets its own title as the <h1> so search/answer engines see one clear topic.
+{%- endcomment -%}
+{%- if page.url == "/" or page.url == "/index.html" -%}
+  {%- assign title_tag = "h1" -%}
+{%- else -%}
+  {%- assign title_tag = "p" -%}
+{%- endif -%}
 <header>
     <div class="inner">
       <a href="{{ '/' | absolute_url }}">
-        <h1 class="site-title">{{ site.title | default: site.github.repository_name }}</h1>
-        <h2 class="tagline">{{ site.description | default: site.github.project_tagline }}</h2>
+        <{{ title_tag }} class="site-title">{{ site.title | default: site.github.repository_name }}</{{ title_tag }}>
+        <p class="tagline">{{ site.description | default: site.github.project_tagline }}</p>
       </a>
       {% include components/nav.html %}
     </div>

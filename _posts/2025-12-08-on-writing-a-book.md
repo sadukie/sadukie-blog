@@ -4,7 +4,7 @@ author: sadukie
 date: "2025-12-08T08:13:50.000Z"
 description: "With the Anthropic Copyright lawsuit, this got some of us talking about writing a book. These are my stories."
 tags: careers
-featuredImage: /assets/images/on-writing-a-book/laptop-for-writing.png
+image: /assets/images/on-writing-a-book/laptop-for-writing.png
 ---
 
 While talking with some friends about the [Anthropic Copyright Settlement](https://www.AnthropicCopyrightSettlement.com/lookup), it led to discussions about book writing. This is my story of co-authoring [Automating Microsoft Windows Server 2008 R2 with Windows PowerShell 2.0](https://www.wiley.com/en-us/Automating+Microsoft+Windows+Server+2008+R2+with+Windows+PowerShell+2.0-p-9781118013861).

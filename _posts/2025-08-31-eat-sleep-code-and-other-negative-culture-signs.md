@@ -4,7 +4,7 @@ author: sadukie
 date: "2025-08-31T21:13:50.000Z"
 description: "After reading about someone privileged enough to not experience negative or toxic cultures, Sadukie spreads the truth of the other side."
 tags: careers
-featuredImage: /assets/images/a-week-of-mondays/dumpster-fire.png
+image: /assets/images/a-week-of-mondays/dumpster-fire.png
 ---
 
 While reading up on some posts around the campfire this weekend, I caught a post about negative and toxic cultures. 🔥 Some people are privileged to not experience that. I'm envious of them. 20+ years in the field, and I am still cautioning women that tech really hasn't gotten better over the past couple decades. Let me share some examples of why.

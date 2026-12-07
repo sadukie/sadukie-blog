@@ -3,6 +3,7 @@ url: "https://sadukie.com"
 lang: en-US
 title: The Adventures of Sadukie
 description: "100% me, unapologetically"
+logo: /assets/images/headshots/sadukie-headshot-2023.png
 remote_theme: just-the-docs/just-the-docs
 future: true
 search_enabled: true
@@ -30,6 +31,11 @@ plugins:
 - jekyll-sitemap
 
 defaults:
+ -
+  scope:
+    path: ""
+  values:
+    image: /assets/images/headshots/sadukie-headshot-2023.png
  -
   scope:
     path: ""

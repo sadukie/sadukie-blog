@@ -8,8 +8,10 @@
       <div class="inner clearfix">
         {% include components/sidebar-search.html %}
         <section id="main-content">
-          {%include components/post-header.html %}
+          <article>
+            {% include components/post-header.html %}
             {{ content }}
+          </article>
           {% include components/share-links.html %}
         </section>       
         <aside id="sidebar">

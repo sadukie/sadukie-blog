@@ -1,7 +1,8 @@
 ---
 title:  "Checking In"
+description: "An update from Sadukie on launching courses with NimblePros Academy, taking on a CodeMash Content Co-Lead role, and what's coming next."
 tags: community careers
-featuredImage: /assets/images/categories/community.png
+image: /assets/images/categories/community.png
 ---
 
 It's been awhile since I last wrote here, so I wanted to check in and let you know what's going on.

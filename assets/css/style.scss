@@ -1,7 +1,7 @@
 ---
 ---
 
-:where(h1, h2, nav) {
+:where(h1, h2, nav, .site-title, .tagline) {
     font-family: "Pacifico", cursive;
 }
 
@@ -31,7 +31,8 @@ header {
     width: auto;
 }
 
-header h1 {
+header h1,
+header .site-title {
     width: auto;
     max-width: 540px;
     margin-top: 0;
@@ -43,7 +44,8 @@ header h1 {
     overflow-wrap: break-word;
 }
 
-header h2 {
+header h2,
+header .tagline {
     width: auto;
     max-width: 540px;
     margin-top: 0;
@@ -206,7 +208,8 @@ nav ul li a {
     font-size: clamp(0.95rem, 3.5vw, 1.4rem) !important;
 }
 
-a h1 {
+a h1,
+a .site-title {
     color: dodgerblue !important;
 }
 

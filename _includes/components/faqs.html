@@ -1,0 +1,14 @@
+{%- comment -%}
+  Renders a list of FAQs as expandable <details> blocks.
+  Usage: {% include components/faqs.html faqs=page.faqs %}
+  Each item needs `question` and `answer` (Markdown).
+  FAQPage structured data is emitted from the same data in head_custom.html.
+{%- endcomment -%}
+<div class="faqs">
+{%- for faq in include.faqs %}
+  <details id="faq-{{ faq.question | slugify }}">
+    <summary><h3>{{ faq.question }}</h3></summary>
+    {{ faq.answer | markdownify }}
+  </details>
+{%- endfor %}
+</div>
