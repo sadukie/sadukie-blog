@@ -247,7 +247,7 @@ That's the medley:
 | The Twelve Days of Christmas | Extension indexers |
 | Silent Night | Memory safety (preview) |
 
-Union types and closed hierarchies are the big gifts this year - exhaustive switches mean the compiler catches the verse you forgot before your users do. The smaller ones, like `with(...)` and labeled `break`, are stocking stuffers that clean up code we've been writing the long way for years. Thanks to Matt for organizing C# Advent again this year, and happy holidays! 🎄
+Union types and closed hierarchies are the big gifts this year - exhaustive switches mean the compiler catches the verse you forgot before your users do. The smaller ones, like `with(...)` and labeled `break`, are stocking stuffers that clean up code we've been writing the long way for years. Thanks to [Matt Groves](https://github.com/mgroves) for starting C# Advent back in 2017 (and for the carol inspiration!), and to [Calvin Allen](https://github.com/CalvinAllen) for helping [keep it going](https://csadvent.christmas/about). Happy holidays! 🎄
 
 ## References
 
