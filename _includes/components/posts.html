@@ -1,6 +1,10 @@
+{% if paginator.page and paginator.page > 1 %}
+<h2>Older Posts - Page {{ paginator.page }} of {{ paginator.total_pages }}</h2>
+{% else %}
 <h2>Recent Posts</h2>
+{% endif %}
 <section id="recentPosts" class="postContainer">
-    {% for post in include.posts limit:10 %}
+    {% for post in include.posts %}
     {% if page.url contains "http" %}
         {% assign domain = '' %}
         {% elsif page.url contains "mailto" %}
