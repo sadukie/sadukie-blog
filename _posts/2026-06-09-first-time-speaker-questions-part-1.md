@@ -4,7 +4,7 @@ author: sadukie
 date: "2026-06-09T08:13:50.000Z"
 description: "How Sadukie got into speaking and one piece of advice for a first-time speaker"
 tags: conferences speaking
-image: /assets/images/categories/community.png
+image: /assets/images/2026-first-time-speaker/part-1-firsts.png
 ---
 
 I was talking with my husband, and he mentioned he was prompted with these questions:
