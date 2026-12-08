@@ -5,6 +5,17 @@ date: "2026-02-09T08:13:50.000Z"
 description: "Ever struggle in changing between programming languages? Realizing their styles really are different? Sadukie explores her experience with these."
 tags: careers
 image: /assets/images/2026-language-personas/language-personas.png
+rest_of_family:
+  - src: /assets/images/2026-language-personas/traits-python.png
+    alt: "Personality profile for Python: friendly, readable, generalist"
+  - src: /assets/images/2026-language-personas/traits-java.png
+    alt: "Personality profile for Java: formal, enterprise-ready, reliable"
+  - src: /assets/images/2026-language-personas/traits-sql.png
+    alt: "Personality profile for SQL: declarative, set-minded, unflappable"
+  - src: /assets/images/2026-language-personas/traits-go.png
+    alt: "Personality profile for Go: minimalist, practical, blunt"
+  - src: /assets/images/2026-language-personas/traits-rust.png
+    alt: "Personality profile for Rust: careful, protective, intense"
 ---
 
 I don't like the idea of managing different personas.
@@ -37,12 +48,4 @@ The things I realize when I look at my projects and how I look at their code.
 
 I don't have personas for these (yet), but if I did, this is how I imagine they'd show up.
 
-![Personality profile for Python: friendly, readable, generalist](/assets/images/2026-language-personas/traits-python.png)
-
-![Personality profile for Java: formal, enterprise-ready, reliable](/assets/images/2026-language-personas/traits-java.png)
-
-![Personality profile for SQL: declarative, set-minded, unflappable](/assets/images/2026-language-personas/traits-sql.png)
-
-![Personality profile for Go: minimalist, practical, blunt](/assets/images/2026-language-personas/traits-go.png)
-
-![Personality profile for Rust: careful, protective, intense](/assets/images/2026-language-personas/traits-rust.png)
+{% include components/carousel.html items=page.rest_of_family label="Personality profiles for the rest of the family" %}

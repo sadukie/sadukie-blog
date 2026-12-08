@@ -482,3 +482,79 @@ aside#sidebar a {
         margin: 10px 0;
     }
 }
+
+.carousel {
+    margin: 24px 0;
+}
+
+.carousel-track {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    border-radius: 8px;
+    outline-offset: 4px;
+    scrollbar-width: thin;
+}
+
+.carousel-track:focus-visible {
+    outline: 3px solid dodgerblue;
+}
+
+.carousel-slide {
+    flex: 0 0 100%;
+    min-width: 0;
+    scroll-snap-align: start;
+}
+
+.carousel-slide img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.carousel-controls {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    margin-top: 12px;
+}
+
+.carousel-controls[hidden] {
+    display: none;
+}
+
+.carousel-btn {
+    min-height: 44px;
+    padding: 6px 14px;
+    border: 2px solid dodgerblue;
+    border-radius: 6px;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    cursor: pointer;
+}
+
+.carousel-btn:hover:not(:disabled) {
+    background: dodgerblue;
+    color: #fff;
+}
+
+.carousel-btn:disabled {
+    opacity: 0.4;
+    border-style: dashed;
+    cursor: default;
+}
+
+.carousel-status {
+    min-width: 5em;
+    text-align: center;
+    font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .carousel-track {
+        scroll-behavior: auto;
+    }
+}

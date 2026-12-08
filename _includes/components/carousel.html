@@ -1,0 +1,71 @@
+{%- comment -%}
+  Image carousel built on native horizontal scrolling with scroll-snap.
+  Usage:
+    {% include components/carousel.html items=page.some_list label="What the slides show" %}
+  where some_list in front matter is a list of { src, alt } entries.
+  Works without JavaScript (swipe/scroll); the script adds buttons, arrow keys and the "n of N" counter.
+{%- endcomment -%}
+{%- assign total = include.items | size -%}
+<figure class="carousel" data-carousel aria-roledescription="carousel" aria-label="{{ include.label | escape }}">
+<div class="carousel-track" tabindex="0">
+{%- for item in include.items %}
+<div class="carousel-slide" role="group" aria-roledescription="slide" aria-label="{{ forloop.index }} of {{ total }}"><img src="{{ item.src | relative_url }}" alt="{{ item.alt | escape }}" loading="lazy" width="1200" height="630"></div>
+{%- endfor %}
+</div>
+<div class="carousel-controls" hidden>
+<button type="button" class="carousel-btn" data-dir="-1" aria-label="Previous slide">&larr; Previous</button>
+<span class="carousel-status" aria-live="polite">1 of {{ total }}</span>
+<button type="button" class="carousel-btn" data-dir="1" aria-label="Next slide">Next &rarr;</button>
+</div>
+</figure>
+<script>
+(function () {
+  if (window.__carouselInit) return;
+  window.__carouselInit = true;
+  function setup(root) {
+    var track = root.querySelector(".carousel-track");
+    var slides = track.querySelectorAll(".carousel-slide");
+    var controls = root.querySelector(".carousel-controls");
+    var status = root.querySelector(".carousel-status");
+    var prev = root.querySelector('[data-dir="-1"]');
+    var next = root.querySelector('[data-dir="1"]');
+    var smooth = window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth";
+    var target = null;
+    var current = function () {
+      return target !== null ? target : Math.round(track.scrollLeft / track.clientWidth);
+    };
+    var show = function (i) {
+      status.textContent = (i + 1) + " of " + slides.length;
+      prev.disabled = i === 0;
+      next.disabled = i === slides.length - 1;
+    };
+    var go = function (i) {
+      i = Math.max(0, Math.min(slides.length - 1, i));
+      target = i;
+      show(i);
+      track.scrollTo({ left: i * track.clientWidth, behavior: smooth });
+    };
+    var update = function () {
+      target = null;
+      show(current());
+    };
+    controls.hidden = false;
+    prev.addEventListener("click", function () { go(current() - 1); });
+    next.addEventListener("click", function () { go(current() + 1); });
+    track.addEventListener("keydown", function (e) {
+      if (e.key === "ArrowLeft") { e.preventDefault(); go(current() - 1); }
+      if (e.key === "ArrowRight") { e.preventDefault(); go(current() + 1); }
+    });
+    var t;
+    track.addEventListener("scroll", function () { clearTimeout(t); t = setTimeout(update, 60); });
+    window.addEventListener("resize", update);
+    update();
+  }
+  function init() {
+    var all = document.querySelectorAll("[data-carousel]");
+    for (var i = 0; i < all.length; i++) setup(all[i]);
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
+  else init();
+})();
+</script>
