@@ -391,6 +391,7 @@ p {
     grid-template-areas:
         "main search"
         "main sidebar";
+    grid-template-rows: auto 1fr;
     align-items: start;
 }
 
@@ -465,6 +466,7 @@ aside#sidebar a {
             "search"
             "main"
             "sidebar";
+        grid-template-rows: auto;
     }
 
     .sidebar-search {
