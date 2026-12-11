@@ -402,6 +402,17 @@ p {
     max-width: 100%;
 }
 
+#main-content .featured-image {
+    margin: 1em 0 1.5em;
+}
+
+#main-content .featured-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+}
+
 #main-content iframe[src*="youtube"],
 #main-content iframe[src*="youtu.be"] {
     width: 100%;
