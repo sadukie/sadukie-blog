@@ -31,11 +31,19 @@ header {
     width: auto;
 }
 
+header .inner > a {
+    display: block;
+    width: fit-content;
+    margin: 0 auto clamp(16px, 3vw, 24px);
+    text-align: center;
+}
+
 header h1,
 header .site-title {
     width: auto;
     max-width: 540px;
-    margin-top: 0;
+    margin: 0 auto;
+    text-align: center;
     font-size: clamp(2rem, 8vw, 72px);
     font-weight: normal;
     line-height: 1.05;
@@ -48,8 +56,8 @@ header h2,
 header .tagline {
     width: auto;
     max-width: 540px;
-    margin-top: 0;
-    margin-bottom: 0;
+    margin: 0.25em auto 0;
+    text-align: center;
     font-size: clamp(1rem, 3.5vw, 26px);
     font-weight: normal;
     line-height: 1.3;
