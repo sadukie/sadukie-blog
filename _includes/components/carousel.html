@@ -9,7 +9,8 @@
 <figure class="carousel" data-carousel aria-roledescription="carousel" aria-label="{{ include.label | escape }}">
 <div class="carousel-track" tabindex="0">
 {%- for item in include.items %}
-<div class="carousel-slide" role="group" aria-roledescription="slide" aria-label="{{ forloop.index }} of {{ total }}"><img src="{{ item.src | relative_url }}" alt="{{ item.alt | escape }}" loading="lazy" width="1200" height="630"></div>
+{%- assign img = site.data.images[item.src] %}
+<div class="carousel-slide" role="group" aria-roledescription="slide" aria-label="{{ forloop.index }} of {{ total }}"><img src="{{ item.src | relative_url }}" alt="{{ item.alt | escape }}" loading="lazy" decoding="async" width="{{ img.width | default: 1200 }}" height="{{ img.height | default: 630 }}"></div>
 {%- endfor %}
 </div>
 <div class="carousel-controls" hidden>

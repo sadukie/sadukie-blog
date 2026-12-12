@@ -5,6 +5,7 @@ date: "2026-07-01T08:13:50.000Z"
 description: "Why are women leaving tech? Micro-aggressions, AI, and tech bros. Let's face it - the culture is still toxic, 20+ years later."
 tags: community culture careers
 image: /assets/images/2026-women-in-tech/chipped-away.png
+image_alt: "The Plight of Women in Tech 20+ Years Later: a speech bubble cut off at “I think we sh—” beside the words interrupted, dismissed, undermined, underestimated"
 ---
 
 20+ years in tech has taught me one undeniable truth: ‘innocent’ micro-aggressions aren't innocent. The constant interruptions, the dismissal of ideas solely because I'm a woman, the subtle undermining - it adds up. It chips away at your confidence, drains your energy, and ultimately, forces you to question your own reality. 😵‍💫

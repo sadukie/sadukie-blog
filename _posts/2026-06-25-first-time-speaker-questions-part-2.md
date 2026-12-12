@@ -4,7 +4,8 @@ author: sadukie
 date: "2026-06-25T08:13:50.000Z"
 description: "In this episode of first-time speaker questions, Sadukie shares insights on submitting talks - including real rejections and selection tips."
 tags: conferences speaking
-image: /assets/images/2026-first-time-speaker/part-2-submissions.png
+image: /assets/images/2026-first-time-speaker/part-2-submissions.jpg
+image_alt: "The Secrets of Submitting Talks: a scatter of talk submissions stamped declined around a single one stamped accepted"
 ---
 
 I get asked how I get so many talk acceptances, and it's a fair question. You naturally hear about the successes, but I want to be transparent - rejections are part of the process too. Let’s break down what goes into submitting talks, backed by real data from past conference submissions (4 declines/1 acceptance at Momentum 2026!) and insights gained through my work on session selection teams.

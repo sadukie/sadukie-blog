@@ -4,7 +4,8 @@ author: sadukie
 date: "2026-01-13T08:13:50.000Z"
 description: "Sadukie checked out 2 PreCompilers on the 1st day of CodeMash 2026 - Mad Scientist Sharks v2.0 and Mob Programming! These are her adventures."
 tags: careers conferences
-image: /assets/images/codemash-2026/codemash-day-1.png
+image: /assets/images/codemash-2026/codemash-day-1.jpg
+image_alt: "CodeMash 2026 Day 1: a robot shark with glowing green eyes on treads, from the Mad Scientist Sharks precompiler"
 ---
 
 Today is the first day of CodeMash 2026. This is a day of 4-hour workshops as well as some KidzMash sessions. Since I've got time this year, I decided to go check out some sessions.
@@ -17,11 +18,11 @@ It started with installing Thonny to use MicroPython to program a Raspberry Pi P
 
 I eventually did get my shark put together and mostly working - though I had my forwards and backwards flipped, my lefts and rights flipped, and my power switch inverted. But - no magic smoke! 💥
 
-![3D printed shark robot with LED eyes](/assets/images/codemash-2026/shark-with-lights.png)
+![3D printed shark robot with LED eyes](/assets/images/codemash-2026/shark-with-lights.jpg){: width="1000" height="753" loading="lazy" decoding="async"}
 
 They have apps for iPhone, Android, and web-driven, talking to the robots using Bluetooth. It was such a neat experience! And yes, there are lasers:
 
-![3D printed shark robot with a laser, aimed at a water bottle](/assets/images/codemash-2026/shark-robot-with-laser.png)
+![3D printed shark robot with a laser, aimed at a water bottle](/assets/images/codemash-2026/shark-robot-with-laser.jpg){: width="1000" height="753" loading="lazy" decoding="async"}
 
 Thankfully, Barry and Brendan had some awesome assistants in the lab, and they floated throughout the lab while we worked.
 

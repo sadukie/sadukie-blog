@@ -5,6 +5,7 @@ date: "2026-01-16T08:13:50.000Z"
 description: "CodeMash announced CodeMash East. Sadukie's first reaction was - Haven't we learned from Clark?! Clearly not! This post explains her reaction."
 tags: conferences culture
 image: /assets/images/2026-learned-from-clark/learned-from-clark.png
+image_alt: "Haven't We Learned from Clark? A map card pairing a past route from Wisconsin Dells to Round Rock, Texas with a new one from Ohio to Virginia"
 ---
 
 Today, [CodeMash announced CodeMash East](https://codemash.org/announcing-codemash-east/). I wish them the best of luck.

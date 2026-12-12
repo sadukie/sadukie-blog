@@ -5,6 +5,7 @@ date: "2026-12-08T08:13:50.000Z"
 description: "A letter to the grade-school girl who loved programming but couldn't picture becoming a programmer - about legitimacy, harassment, and representation."
 tags: careers community life
 image: /assets/images/2026-dear-me/dear-me.png
+image_alt: "Dear Me, You Will Be the Representation: a retro beige computer whose green screen shows a BASIC program that prints “You will be the representation”"
 ---
 
 My friend Jenna wrote a beautiful letter to their younger self - [Dear Me, on Day One in QA](https://theywrestletest.substack.com/p/dear-me-on-day-one-in-qa) - and it got me thinking about what I would say to mine. My letter can't start on day one of a job, though. It has to go all the way back to the girl in grade school, because so much of who I am in this career started with her.

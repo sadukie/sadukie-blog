@@ -5,6 +5,7 @@ date: "2026-06-18T08:13:50.000Z"
 description: "Yet another career panel of all men?! There is no excuse for this. In this post, Sadukie links to groups for finding others in tech."
 tags: conferences speaking
 image: /assets/images/2026-manels/no-excuses.png
+image_alt: "No Excuses for Manels: an all-male panel under a spotlight while a crowd of colorful, diverse speakers waits in the audience"
 ---
 
 This morning, I caught a picture of a career panel for an event for college kids for an organization that builds tech talent. Listen, I like that we're helping college kids. But there's still the disservice of manels - panels made up of only men - and not representing other groups. 😩

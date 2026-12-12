@@ -5,6 +5,7 @@ date: "2026-01-19T08:13:50.000Z"
 description: "Someone at CodeMash told me the Cleveland tech scene is dead. Oddly enough, it isn't! Here are the Northeast Ohio groups still meeting up."
 tags: community
 image: /assets/images/2026-cleveland-tech/cleveland-tech-not-dead.png
+image_alt: "Cleveland Tech is not Dead! A green heartbeat line pulses over a city skyline beside vitals reading 33 groups, 5 events, 4 orgs"
 ---
 
 While I was at CodeMash 2026, I had someone come up to me and tell me that the Cleveland tech community is dead. I knew that they were either not from around here or not connected to the right people. (And funny that they tell _me_ this? 🤔) So let's set some things straight.

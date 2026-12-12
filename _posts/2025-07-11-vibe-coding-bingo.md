@@ -4,6 +4,7 @@ date: "2025-07-11T08:00:00.000Z"
 description: "What happens when the BINGO caller can't make it to the family reunion? We vibe code one with GitHub Copilot in VS Code! Here's how it went."
 tags: careers life
 image: /assets/images/vibe-coding-bingo/bingo-ladies.png
+image_alt: "Older women concentrating on their cards in a busy bingo hall"
 ---
 
 July is a busy month for me - from birthdays and anniversaries to prepping for my family reunion. I come from a very large family, and we all get together once a year to see each other. There are hot dogs, horseshoes, the business meeting, egg toss, kids' games, crafting contests, and BINGO!
@@ -39,7 +40,7 @@ I wanted to make sure that my colors of `LemonChiffon` and `DodgerBlue` were cap
 
 I appreciated that I could tell it what colors I wanted and what to tweak in the design. The BINGO grid took a bit of getting it right, as it initially started with a bad flex-grid layout with letters next to each other. But I was able to work out the UX kinks.
 
-![Bingo Caller Blazor app in Lemon Chiffon, Dodger Vlue, and green](/assets/images/vibe-coding-bingo/bingo-caller-blazor.jpg)
+![Bingo Caller Blazor app in Lemon Chiffon, Dodger Vlue, and green](/assets/images/vibe-coding-bingo/bingo-caller-blazor.jpg){: width="1000" height="514" loading="lazy" decoding="async"}
 
 The Blazor component does support Text-to-Speech as well. However, when we added the dropdown to choose a voice, that caused the app to be unresponsive. So we backed that feature out.
 

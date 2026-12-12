@@ -4,6 +4,7 @@ date: "2025-06-15T08:00:00.000Z"
 description: "Want your own internal ChatGPT? Learn how I ran Open WebUI bundled with Ollama in Portainer to chat with large language models at home."
 tags: ai
 image: /assets/images/running-openwebui-and-ollama-in-portainer/llama-container.png
+image_alt: "A llama stepping out of an open shipping container into a mountain landscape"
 ---
 
 Recently, my husband decided to explore running [Portainer](https://portainer.io) to learn about containers. Since we're both on container adventures at the moment, we're both working with containers on Portainer.

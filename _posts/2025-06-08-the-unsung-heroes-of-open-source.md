@@ -4,6 +4,7 @@ date: "2025-06-08T08:00:00.000Z"
 description: "Why transparency, gratitude, and sustainable support matter for open source maintainers - and how a little appreciation can go a long way."
 tags: careers community
 image: /assets/images/unsung-heroes/superhero-campfire.png
+image_alt: "Three caped superheroes relaxing around a campfire"
 ---
 
 Behind every successful open-source project are dedicated maintainers who pour their time, expertise, and passion into building and sustaining these vital tools. Yet, the realities of open-source maintenance are often misunderstood, leading to friction and unrealistic expectations within the community. It's time to shine a light on what truly makes open-source thrive: **transparency**, **genuine gratitude**, and a **sustainable model** that recognizes the immense effort involved.

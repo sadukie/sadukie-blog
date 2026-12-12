@@ -4,6 +4,7 @@ date: "2025-07-18T08:00:00.000Z"
 description: "Not every week is sunshine and rainbows. Sadukie shares a hard week of worry for a friend detained by ICE, migraines, family struggles, and stubborn bugs."
 tags: life
 image: /assets/images/a-week-of-mondays/dumpster-fire.png
+image_alt: "A dumpster engulfed in flames against a black background"
 ---
 
 This has been a week of Mondays.

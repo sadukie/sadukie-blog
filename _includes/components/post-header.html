@@ -20,7 +20,8 @@
 {%- if page.image and page.image != site.logo -%}
   {%- unless page.image contains '/assets/images/categories/' or page.content contains page.image -%}
 <figure class="featured-image">
-  <img src="{{ page.image | relative_url }}" alt="{{ page.image_alt | default: '' }}" width="1200" height="630" />
+  {%- assign img = site.data.images[page.image] %}
+  <img src="{{ page.image | relative_url }}" alt="{{ page.image_alt | default: '' | escape }}" width="{{ img.width | default: 1200 }}" height="{{ img.height | default: 630 }}" fetchpriority="high" decoding="async" />
 </figure>
   {%- endunless -%}
 {%- endif %}

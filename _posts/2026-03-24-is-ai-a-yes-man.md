@@ -5,6 +5,7 @@ date: "2026-03-24T08:13:50.000Z"
 description: "I don't work well with yes men, so when AI backs down and tells me I'm right, I trust it less. I asked several LLMs to explain why they do it."
 tags: ai
 image: /assets/images/2026-yes-man/yes-man.png
+image_alt: "Is AI a Yes Man? A chat window where Gemma, ChatGPT, Gemini and Perplexity each answer “Are you a yes man?” with no"
 ---
 
 One of the types of people in the world that I don't get along with are "yes men". I don't like people who just say yes to everything. I like when people think for themselves. Responses like "oh yeah, right" or "you're right"  get me frustrated, especially when I'm not looking for a "yes" answer. Why am I wasting my time doing this research if I'm right (which I know I'm most likely not right anyhow)?

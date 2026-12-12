@@ -4,7 +4,8 @@ author: sadukie
 date: "2025-12-08T08:13:50.000Z"
 description: "The Anthropic copyright settlement got friends talking about writing books. Here's my story of co-authoring a Windows Server 2008 R2 PowerShell book."
 tags: careers content-creation
-image: /assets/images/on-writing-a-book/laptop-for-writing.png
+image: /assets/images/on-writing-a-book/laptop-for-writing.jpg
+image_alt: "An open laptop on a wooden table by a sunny window"
 ---
 
 While talking with some friends about the [Anthropic Copyright Settlement](https://www.AnthropicCopyrightSettlement.com/lookup), it led to discussions about book writing. This is my story of co-authoring [Automating Microsoft Windows Server 2008 R2 with Windows PowerShell 2.0](https://www.wiley.com/en-us/Automating+Microsoft+Windows+Server+2008+R2+with+Windows+PowerShell+2.0-p-9781118013861).

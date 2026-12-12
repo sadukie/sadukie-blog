@@ -32,6 +32,17 @@ plugins:
 - jekyll-paginate
 - jekyll-redirect-from
 
+# Setting exclude replaces Jekyll's defaults, so they're repeated here.
+exclude:
+  - scripts/
+  - Gemfile
+  - Gemfile.lock
+  - node_modules/
+  - vendor/bundle/
+  - vendor/cache/
+  - vendor/gems/
+  - vendor/ruby/
+
 # Home page pagination (jekyll-paginate only works on index.html)
 paginate: 10
 paginate_path: "/page/:num/"

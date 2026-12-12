@@ -3,8 +3,8 @@
   site-wide default in _config.yml). We only add the alt text here.
 {% endcomment %}
 {% if page.image %}
-  <meta property="og:image:alt" content="{{ page.title | escape }}">
-  <meta name="twitter:image:alt" content="{{ page.title | escape }}">
+  <meta property="og:image:alt" content="{{ page.image_alt | default: page.title | escape }}">
+  <meta name="twitter:image:alt" content="{{ page.image_alt | default: page.title | escape }}">
 {% endif %}
 
 {% feed_meta %}

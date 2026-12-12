@@ -4,6 +4,7 @@ date: "2025-06-09T08:00:00.000Z"
 description: "Community leadership burnout: how dedication turns into dread, why stepping down feels like failure, and why passing the torch matters."
 tags: careers community
 image: /assets/images/weight-of-community/weight-of-the-world.png
+image_alt: "A statue of Atlas holding the globe on his shoulders"
 ---
 
 For over 15 years, many of us have poured our hearts and countless hours into building and nurturing this community. We've watched it grow, celebrated its successes, and weathered its storms. It's been a labor of love, a testament to the power of collective spirit. But lately, that love has started to feel like a heavy burden, and frankly, some of the long-time organizers are getting tired.

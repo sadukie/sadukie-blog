@@ -5,6 +5,7 @@ date: "2026-04-28T08:13:50.000Z"
 description: "Reading up on neurospicy traits, I started wondering if maybe 'Well Actually Man' is just another neurospicy person on a mission."
 tags: ai
 image: /assets/images/2026-well-actually/well-actually.png
+image_alt: "Thoughts on “Well, Actually” Man: a speech bubble saying “Well, actually…” with a magnifying glass, from a raised hand in an audience"
 ---
 
 In February 2026, I went through a lot of assessments and interviews to better understand myself. When I have a feeling about not fitting in, especially in places I considered safe, then I know I need to get help. So I've learned a lot about my neurospicy (NS) self. I went down the rabbit hole of reading up on neurospicy tendencies - as I live and work in a very neurodivergent world. And it got me thinking....

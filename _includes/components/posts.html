@@ -15,7 +15,13 @@
         <div class="card">    
             <a href="{{domain}}{{ post.url }}">{{ post.title }}</a><br />({{ post.date | date: "%Y-%m-%d" }})<br />
             {% if post.image and post.image != site.logo %}
-                <a href="{{domain}}{{ post.url }}"><img src="{{site.url}}{{post.image }}" alt="" /></a>
+                {%- assign img = site.data.images[post.image] -%}
+                {%- comment -%} Sizes come from _data/images.yml (scripts/images.py update). Cards are 280px wide, full width under 500px. {%- endcomment %}
+                <a href="{{domain}}{{ post.url }}"><img src="{{ post.image | relative_url }}"
+                    {%- if img.thumb %} srcset="{{ img.thumb | relative_url }} 600w, {{ post.image | relative_url }} {{ img.width }}w" sizes="(max-width: 500px) 100vw, 280px"{% endif %}
+                    alt="{{ post.image_alt | default: '' | escape }}"
+                    {%- if img %} width="{{ img.width }}" height="{{ img.height }}"{% endif %}
+                    {%- unless forloop.first %} loading="lazy"{% endunless %} decoding="async" /></a>
             {% endif %}
 
         </div>

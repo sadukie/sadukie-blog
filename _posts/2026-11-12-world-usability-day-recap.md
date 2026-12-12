@@ -5,6 +5,7 @@ date: "2026-11-12T08:13:50.000Z"
 description: "Sadukie had the privilege to attend World Usability Day 2026 hosted by UX Akron and presented my talk 'Beyond the Prompt'. This is Sadukie's recap of the event!"
 tags: ai conferences ux
 image: /assets/images/2026-world-usability-day/lineup.png
+image_alt: "Recap of World Usability Day 2026: a timeline of the day's talks, from Beyond the Prompt to Cutting Tokens, Cutting Carbon"
 ---
 
 What a wonderful day at World Usability Day 2026 hosted by UX Akron!

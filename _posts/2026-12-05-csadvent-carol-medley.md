@@ -4,7 +4,8 @@ author: sadukie
 date: "2026-12-05T08:00:00.000Z"
 description: "For C# Advent 2026, Sadukie sings through C# 15 one carol at a time - union types, closed hierarchies, labeled break and continue, and more."
 tags: cs-advent dotnet csharp
-image: /assets/images/2026-csadvent/carol-medley.png
+image: /assets/images/2026-csadvent/carol-medley.jpg
+image_alt: "A C# 15 Carol Medley: a music staff in C# major with notes labeled union, closed, with, break and this, on a snowy night background"
 ---
 
 Every year, C# Advent comes around, and every year, I find a way to make it a little ridiculous. Matt Groves set the tone with [The 12 Days of C# Advent](https://youtu.be/D4udjhRjW4o?si=whw9yBv2f667c-0D) - go watch it, I'll wait. 🎶 Now that you've got a carol stuck in your head, let's keep the music going!

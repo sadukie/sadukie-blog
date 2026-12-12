@@ -3,7 +3,8 @@ title: Stir Trek 2025 recap
 date: "2025-05-04T08:00:00.000Z"
 description: "From front-end technologies to .NET-related topics, these are some of the things Sadukie shares from Stir Trek 2025!"
 tags: conferences careers
-image: /assets/images/categories/community.png
+image: /assets/images/categories/community.jpg
+image_alt: "Colorful wooden meeple game pieces gathered in a loose circle"
 ---
 
 On May 2nd, I had the opportunity to attend [Stir Trek](https://stirtrek.com). While [Dante kept telling me "I'm not supposed to be here today"](/2025/05/01/not-supposed-to-be-here), I knew the universe had reasons for playing out like it did. So for that, I'm thankful!

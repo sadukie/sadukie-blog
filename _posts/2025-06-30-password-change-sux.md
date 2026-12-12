@@ -4,6 +4,7 @@ date: "2025-06-30T08:00:00.000Z"
 description: "Another Sadukie on User eXperience (SUX) post: an M365 password update on my phone during an arthritis flare-up, and how we can do better."
 tags: ux
 image: /assets/images/password-reset-experience/blurred-laptop.png
+image_alt: "A blurry close-up of a laptop screen showing a web browser"
 ---
 
 Oh look... another Sadukie on User eXperience (SUX) post, and big surprise it's about Microsoft. 😩
@@ -24,7 +25,7 @@ Then, I have to hope I typed it correctly. There's no Password Reveal Button for
 
 This is a Password Reveal Button:
 
-![Password input with an eye icon at the far right. The eye allows the user to reveal the password in the box.](/assets/images/password-reset-experience/password-reveal-button.png)
+![Password input with an eye icon at the far right. The eye allows the user to reveal the password in the box.](/assets/images/password-reset-experience/password-reveal-button.png){: width="342" height="77" loading="lazy" decoding="async"}
 
 Now, I need to make sure that I come up with a new password and type it correctly twice. Again, no Password Reveal Buttons.
 
@@ -51,7 +52,7 @@ Fine, I'll password reset this. 🔥
 
 Listen, I know the purpose of CAPTCHAs. I know that accessibilty is hard. But I am not awake enough to deal with this "drunken letter" CAPTCHA:
 
-!["Get back into your account" screen with a textbox for the "email or username" as well as an awful captcha that has an audio option and a refresh option. The letters look like they were rendered by a drunken AI generator.](/assets/images/password-reset-experience/drunken-ai-captcha.png)
+!["Get back into your account" screen with a textbox for the "email or username" as well as an awful captcha that has an audio option and a refresh option. The letters look like they were rendered by a drunken AI generator.](/assets/images/password-reset-experience/drunken-ai-captcha.png){: width="674" height="458" loading="lazy" decoding="async"}
 
 ## Why the Drunken Letters CAPTCHA Sucks
 

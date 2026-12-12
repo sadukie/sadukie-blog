@@ -5,6 +5,7 @@ date: "2026-07-12T08:13:50.000Z"
 description: "Without emotional safety, you won't get fully authentic representation. It's an underlying part of building a supportive, inclusive community."
 tags: community culture
 image: /assets/images/2026-emotional-safety/ripple-effect.png
+image_alt: "The Importance of Emotional Safety, with a quote about showing the full spectrum of emotions, beside glowing ripples spreading on dark water"
 ---
 
 We often talk about physical safety - locks, alarms, awareness. But there's another kind of safety that's just as vital, one that underpins our ability to truly be - emotional safety. It's the feeling of knowing you can be vulnerable, honest, and authentic without fear of judgment, dismissal, or harm. And when it's shattered? The impact is profound.

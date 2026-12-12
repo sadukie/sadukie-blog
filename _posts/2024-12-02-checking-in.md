@@ -3,7 +3,8 @@ title:  "Checking In"
 date: "2024-12-02T08:00:00.000Z"
 description: "An update from Sadukie on launching courses with NimblePros Academy, taking on a CodeMash Content Co-Lead role, and what's coming next."
 tags: community careers
-image: /assets/images/categories/community.png
+image: /assets/images/categories/community.jpg
+image_alt: "Colorful wooden meeple game pieces gathered in a loose circle"
 ---
 
 It's been awhile since I last wrote here, so I wanted to check in and let you know what's going on.

@@ -4,7 +4,8 @@ author: sadukie
 date: "2026-11-11T08:13:50.000Z"
 description: "This year, Sadukie's honorariums go to Vets Who Code, which trains veterans and military spouses in software engineering. Learn more about them!"
 tags: community
-image: /assets/images/2026-vets-who-code/dog-tags.png
+image: /assets/images/2026-vets-who-code/dog-tags.jpg
+image_alt: "About Vets Who Code: two military dog tags reading “For veterans and military spouses” and “Software eng, 17 weeks, 375 topics, 100% free”"
 ---
 
 To all of you who've served in our military, thank you for your service. 🙏🏻
