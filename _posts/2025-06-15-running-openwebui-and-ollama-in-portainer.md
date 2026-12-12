@@ -54,7 +54,7 @@ Let's talk about what's going on:
 - `docker run` - starting a Docker container
 - `-d` - detached mode
 - `-p 3000:8080` - maps port 8080 in the container to port 3000 on the host machine. This lets you access the Open WebUI site at http://localhost:3000, which calls to port 8080 on the container.
-- `--gpus=all` - makes all available GPUs accessible to the container. We need this because Open WebUI is designed to use the GPUs for accelerating LLM inferencing. 
+- `--gpus=all` - makes all available GPUs accessible to the container. We need this because Ollama, which runs the models in this bundled image, uses the GPUs to accelerate LLM inferencing.
 - `-v ollama:/root/.ollama` - creates a volume named `ollama`. The container's `/root/.ollama` is how to access the mounted `ollama` volume.
 - `-v open-webui:/app/backend/data` - creates a volume named `open-webui`. This container's `/app/backend/data` is how to access the mounted `open-webui` volume.
 - `--name open-webui` - the name for this Docker container
@@ -93,9 +93,12 @@ volumes:
   open-webui:
 ```
 
+**Note**: _This compose file uses `version: '3.8'`, which was relevant when I wrote this post in June 2025. It's outdated for newer readers: current versions of Docker Compose treat the top-level `version` field as obsolete and ignore it, so you can leave that line out._
+
 Note that the equivalent to `--gpus=all` involves 2 things:
-    - `runtime: nvidia`
-    - the environment variable `NVIDIA_VISIBLE_DEVICES=all`
+
+- `runtime: nvidia`
+- the environment variable `NVIDIA_VISIBLE_DEVICES=all`
 
 This is how I deployed Open WebUI + Ollama in Portainer:
 
