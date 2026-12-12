@@ -5,7 +5,7 @@ description: "Sadukie asks Google Gemini to write a poem explaining Gen Alpha sl
 tags: ai culture
 ---
 
-I have to thank [CodeMom](https://codemom.net/about) for introducing me to Mr. Lindsay videos in understanding the ridiculous statements that my middle schooler may throw at me this year. (Yes, my oldest is a middle schooler this year!)
+I have to thank CodeMom for introducing me to Mr. Lindsay videos in understanding the ridiculous statements that my middle schooler may throw at me this year. (Yes, my oldest is a middle schooler this year!)
 
 I also have to thank [Ardalis](https://ardalis.com/) for encouraging me to work with the LLMs and see what they can do. He's showed some pretty cool practical things like [pair programming](https://youtu.be/CZ0F9XanCrE?si=v3qEpO8Ge42yFfLp). Though – it has also got me testing it with ridiculous prompts. I like ELI5 really complex concepts, explain this tech concept to an unlikely audience, or having it role play and give me better examples.
 

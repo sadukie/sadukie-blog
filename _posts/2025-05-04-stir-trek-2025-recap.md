@@ -31,7 +31,7 @@ In this talk, he has a lot of features of C# that he calls out. Every time I see
 
 Then there were mentions of string interpolation - which I also am a huge fan of. He also showed raw strings and interpolation in raw strings. While that can get scary to work with, it was good to see how that could be accomplished. Again, my Python brain was happy to see f-strings and raw strings. The implementations translated well with my brain. The one thing that wasn't called out though is that you have to be careful with string interpolation and timing. Structured loggers - such as Serilog - don't always work well with interpolated strings. So consider that when working with strings and whether you want to use interpolation.
 
-Another concept that Brendan pointed out is Overload Resolution Priority. This one allows you to set the priority for method overloads to make it easier for the compiler to determine which method to use when their specificities match. This caught my attention because I never really thought of [method specificity in C#](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/proposals/csharp-13.0/overload-resolution-priority). It got me thinking, though. 
+Another concept that Brendan pointed out is Overload Resolution Priority. This one allows you to set the priority for method overloads to make it easier for the compiler to determine which method to use when their specificities match. This caught my attention because I never really thought of method specificity in C#. It got me thinking, though. 
 
 There were plenty of other features mentioned, and that's why I like this talk. Brendan did what he could to cover as many different features and hidden gems of C# in 45 minutes. I know there were features he didn't have time to show. This is a talk that makes you realize how vast C# is and yet how much room there is for growth as well.
 
@@ -41,7 +41,7 @@ The title here is truth in advertising - if you wanted the basics of Blazor, the
 
 ## Jeff Fritz's "Let's Aspireify a Real World App"
 
-In this talk, Fritz showed us [Aspireify](https://aspireify.net), walking through how .NET Aspire works, the features, and showing how he evolves from regions to extension methods. This is a good start for understanding the potential of .NET Aspire. There's a lot that can be done, and Jeff does a great job of pointing that out. I liked how he asked if [Ardalis](https://ardalis.com) was around before he mentioned regions. 😂 I don't think he realized though that I also do not like regions. I get it from a presentation stand point, but it doesn't make me dislike them less.
+In this talk, Fritz showed us Aspireify, walking through how .NET Aspire works, the features, and showing how he evolves from regions to extension methods. This is a good start for understanding the potential of .NET Aspire. There's a lot that can be done, and Jeff does a great job of pointing that out. I liked how he asked if [Ardalis](https://ardalis.com) was around before he mentioned regions. 😂 I don't think he realized though that I also do not like regions. I get it from a presentation stand point, but it doesn't make me dislike them less.
 
 Aspireify is not a small project. There are a lot of Aspire components. However, he did mention that he has it running for less than $20/month. It isn't as expensive as people thought it might be. He did a good job of pointing out that Azure isn't necessarily as expensive as we may think.
 

@@ -39,7 +39,7 @@ Some of these groups meet in-person. Some of these may be virtual only. However,
 - [OCWiC ACM-W Professional Chapter](https://ocwic.org/)
 - [Ohio North Data Training](https://www.meetup.com/ohio-north-database-training/)
 - [Open Cleveland](https://www.meetup.com/open-cleveland/)
-- [PMI Northeast Ohio Chapter](https://www.pmineo.org/)
+- [PMI Northeast Ohio Chapter](https://pmineo.org/)
 - [ProductTank Cleveland](https://www.meetup.com/cleveland-product-meetup/)
 - [Stark A11y](https://a11ysofstark.org/)
 - [The Ingeneers - Cleveland's Creative Collaborative](https://www.meetup.com/the-ingeneers-ingenuity-clevelands-creative-collaborative/)

@@ -73,7 +73,7 @@ This talk – as well as talking with friends at lunch after the event – got m
 
 ## Dungeons, Dragons, and Graph Databases
 
-I was excited to see Guy Royse at CodeMash, and I was even more excited to see that he was talking about graph databases. When I saw his session abstract, I perked up at the mention of Cypher, wondering if Neo4j would be mentioned. However, I learned he was talking about [RedisGraph](https://oss.redis.com/redisgraph/#:~:text=RedisGraph%20is%20the%20first%20queryable%20Property%20Graph%20database,Primary%20features%3A%20Based%20on%20the%20Property%20Graph%20Model), which uses a set of query syntax from the Cypher language. I also learned about the existence of [openCypher](https://opencypher.org/).
+I was excited to see Guy Royse at CodeMash, and I was even more excited to see that he was talking about graph databases. When I saw his session abstract, I perked up at the mention of Cypher, wondering if Neo4j would be mentioned. However, I learned he was talking about RedisGraph, which uses a set of query syntax from the Cypher language. I also learned about the existence of [openCypher](https://opencypher.org/).
 
 I unfortunately didn’t stay long in Guy’s talk, as graph databases and Cypher were familiar topics for me and my low energy indicator was kicking in. So… off to lunch! But rest assured… RedisGraph is on my list of technologies to play with and also present on in the future.
 
