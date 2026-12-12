@@ -1,5 +1,6 @@
 ---
 title: "Musical Memories – Go-to Songs"
+date: "2024-07-01T08:00:00.000Z"
 description: "A trip to hear the Cleveland Orchestra play Raiders of the Lost Ark got Sadukie thinking about her go-to warm-up songs on clarinet, recorder, tin whistle, and more."
 tags: music
 image: /assets/images/categories/music.png

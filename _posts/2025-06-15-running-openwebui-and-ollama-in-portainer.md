@@ -1,6 +1,7 @@
 ---
 title: "Running Open WebUI + Ollama in Portainer"
-description: "Learn how to run Open WebUI with Ollama in Portainer."
+date: "2025-06-15T08:00:00.000Z"
+description: "Want your own internal ChatGPT? Learn how I ran Open WebUI bundled with Ollama in Portainer to chat with large language models at home."
 tags: ai
 image: /assets/images/running-openwebui-and-ollama-in-portainer/llama-container.png
 ---

@@ -3,3 +3,27 @@ sadukie:
   twitter: sadukie
   picture: /assets/images/headshots/sadukie-headshot-2023.png
   url: https://sadukie.com/about-me/
+  tagline: "Wife, mom, techie - 100% me, unapologetically"
+  # Full bio, kept in sync with https://sessionize.com/sadukie.
+  # Shown on /about-me/.
+  bio: >-
+    Sadukie is a tech polyglot who brings code to life and helps others unlock
+    their potential through teaching and mentorship. As a seasoned software
+    architect with deep expertise in user experience and human-centered design,
+    she translates UX principles directly for developers - making it easy for
+    engineering teams to build intuitive, user-first software and hit the ground
+    running. When technical or design roadblocks pop up, she’s the one who
+    clears the path - breaking down complex ideas and helping teams communicate
+    more effectively. A natural connector and strong community advocate,
+    Sadukie loves bringing people together across the tech world. Whether she’s
+    mentoring, speaking, coding, or juggling life's adventures, her mission
+    stays the same: to make tech and UX more approachable and spark confidence
+    in every developer’s journey.
+  # Short bio (first and last sentences of the full bio).
+  # Shown in the bio box at the end of each post.
+  bio_short: >-
+    Sadukie is a tech polyglot who brings code to life and helps others unlock
+    their potential through teaching and mentorship. Whether she’s mentoring,
+    speaking, coding, or juggling life's adventures, her mission stays the same:
+    to make tech and UX more approachable and spark confidence in every
+    developer’s journey.

@@ -1,5 +1,6 @@
 ---
 title: Unveiling Self-Confidence - Retrospective of 2023
+date: "2023-12-30T08:00:00.000Z"
 description: "Sadukie looks back at 2023 - a slow consulting pipeline, joining NimblePros, leaving a group that wasn't welcoming, and finding her self-confidence along the way."
 tags: careers community
 image: /assets/images/categories/community.png

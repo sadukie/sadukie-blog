@@ -1,8 +1,11 @@
 ---
 title: "Representation Matters"
-description: "A conference with a diverse speaker line-up promoted only 1 woman out of 10 speakers. Sadukie explains why representation matters and calls out conferences that get it right."
+date: "2025-04-22T08:00:00.000Z"
+description: "A conference promoted only 1 woman among 10 speakers. Sadukie explains why representation matters and calls out conferences that get it right."
 tags: community careers
 image: /assets/images/categories/community.png
+redirect_from:
+  - /2025/04/22/repesentation-matters.html
 ---
 
 I'm normally not this fired up unless something really irks me. I heard this news earlier today and am still seething late in the day. Time to blog.

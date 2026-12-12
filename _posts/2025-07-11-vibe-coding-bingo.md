@@ -1,6 +1,7 @@
 ---
 title: "Vibe Coding a BINGO Caller"
-description: "What happens when the BINGO caller can't make it to the family reunion? We vibe code one!"
+date: "2025-07-11T08:00:00.000Z"
+description: "What happens when the BINGO caller can't make it to the family reunion? We vibe code one with GitHub Copilot in VS Code! Here's how it went."
 tags: careers life
 image: /assets/images/vibe-coding-bingo/bingo-ladies.png
 ---

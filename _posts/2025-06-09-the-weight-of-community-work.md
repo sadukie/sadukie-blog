@@ -1,6 +1,7 @@
 ---
 title: "The Weight of Community Work"
-description: "Explore the challenges of community leadership and burnout. Learn how dedication can turn into dread, why stepping down feels like failure, and the importance of passing the torch."
+date: "2025-06-09T08:00:00.000Z"
+description: "Community leadership burnout: how dedication turns into dread, why stepping down feels like failure, and why passing the torch matters."
 tags: careers community
 image: /assets/images/weight-of-community/weight-of-the-world.png
 ---

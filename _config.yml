@@ -30,6 +30,7 @@ plugins:
 - jekyll-feed
 - jekyll-sitemap
 - jekyll-paginate
+- jekyll-redirect-from
 
 # Home page pagination (jekyll-paginate only works on index.html)
 paginate: 10

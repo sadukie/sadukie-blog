@@ -1,0 +1,13 @@
+{%- assign bio_author = site.data.authors[page.author] -%}
+{%- if bio_author and bio_author.bio_short -%}
+<aside class="author-bio" aria-labelledby="author-bio-heading">
+  {%- if bio_author.picture %}
+  <img src="{{ bio_author.picture | relative_url }}" alt="" width="96" height="96" loading="lazy" />
+  {%- endif %}
+  <div>
+    <h2 id="author-bio-heading">About {{ bio_author.name }}</h2>
+    <p>{{ bio_author.bio_short }}</p>
+    <p><a href="{{ '/about-me/' | relative_url }}" rel="author">More about Sadukie</a></p>
+  </div>
+</aside>
+{%- endif -%}

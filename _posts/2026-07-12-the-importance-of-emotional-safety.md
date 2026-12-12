@@ -2,7 +2,7 @@
 title: "The Importance of Emotional Safety"
 author: sadukie
 date: "2026-07-12T08:13:50.000Z"
-description: "Without emotional safety, you will not get fully authentic representation. Emotional safety is an underlying part of being able to build a supportive, inclusive community."
+description: "Without emotional safety, you won't get fully authentic representation. It's an underlying part of building a supportive, inclusive community."
 tags: community culture
 image: /assets/images/2026-emotional-safety/ripple-effect.png
 ---

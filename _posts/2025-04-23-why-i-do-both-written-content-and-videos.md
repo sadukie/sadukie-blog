@@ -1,6 +1,7 @@
 ---
 title: Why I Do Both Written Content and Videos
-description: "Learn why I create both video and written content. You might be surprised as to why!"
+date: "2025-04-23T08:00:00.000Z"
+description: "Inspired by a question on a Twitch stream, I explain why I create both written content and videos. You might be surprised as to why!"
 tags: community training content-creation
 image: /assets/images/categories/community.png
 ---

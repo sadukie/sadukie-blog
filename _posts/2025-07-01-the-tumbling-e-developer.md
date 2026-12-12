@@ -1,6 +1,7 @@
 ---
 title: "The Tumbling E Developer - Or a Grown Up T-Shaped Developer"
-description: "What happens when a T-shaped developer's career carries on? They become a Tumbling E Developer! Read on!"
+date: "2025-07-01T08:00:00.000Z"
+description: "What happens when a T-shaped developer's career carries on? They become a Tumbling E Developer! Here's how my own career took that shape."
 tags: careers
 image: /assets/images/tumbling-e-developer/tumbling-e-oops.jpg
 ---

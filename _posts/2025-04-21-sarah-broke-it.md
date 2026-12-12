@@ -1,5 +1,6 @@
 ---
 title:  "Sarah Broke It"
+date: "2025-04-21T08:00:00.000Z"
 description: "Sadukie broke her WordPress blog trying to update it. Here's why that turned out to be a good thing and led her to a static site on GitHub Pages."
 tags: content-creation
 ---

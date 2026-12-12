@@ -1,5 +1,6 @@
 ---
 title: "Gemini Adventures: Skibidi Learning with Ohio Riz 🤔"
+date: "2024-07-12T08:00:00.000Z"
 description: "Sadukie asks Google Gemini to write a poem explaining Gen Alpha slang - skibidi, GYAT, riz, Ohio, and cap - to a Xennial. Did the LLM get it right?"
 tags: ai culture
 ---

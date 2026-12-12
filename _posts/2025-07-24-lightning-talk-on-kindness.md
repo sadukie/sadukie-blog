@@ -1,5 +1,6 @@
 ---
 title: The Lightning Talk on Kindness
+date: "2025-07-24T08:00:00.000Z"
 description: "Sadukie planned a lightning talk on .NET Aspire but instead gave one on the power of kindness in a world of despair. Here's why, and how small acts of kindness help."
 tags: speaking culture
 image: /assets/images/lightning-talk-on-kindness/bee-kind.png

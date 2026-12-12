@@ -1,6 +1,7 @@
 ---
 title: "The Unsung Heroes of Open Source: Why Transparency, Gratitude, and Sustainable Support Matter"
-description: "Discover why transparency, gratitude, and sustainable support are crucial for maintaining open source projects. Learn about the hidden costs and how a little appreciation can go a long way."
+date: "2025-06-08T08:00:00.000Z"
+description: "Why transparency, gratitude, and sustainable support matter for open source maintainers - and how a little appreciation can go a long way."
 tags: careers community
 image: /assets/images/unsung-heroes/superhero-campfire.png
 ---

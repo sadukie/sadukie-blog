@@ -1,5 +1,6 @@
 ---
 title: Choosing Not to Support Technologies
+date: "2025-05-15T08:00:00.000Z"
 description: "Learn when and why it's okay to choose not to support certain technologies in your career. Discover how to handle past experiences with unwanted tech on your resume."
 tags: careers
 ---

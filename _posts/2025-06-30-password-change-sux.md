@@ -1,6 +1,7 @@
 ---
 title: "M365 Password Update Experience SUX"
-description: "How can we do better password update experiences? Read on!"
+date: "2025-06-30T08:00:00.000Z"
+description: "Another Sadukie on User eXperience (SUX) post: an M365 password update on my phone during an arthritis flare-up, and how we can do better."
 tags: ux
 image: /assets/images/password-reset-experience/blurred-laptop.png
 ---

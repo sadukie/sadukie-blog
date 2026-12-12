@@ -2,7 +2,7 @@
 title: "First-Time Speaker Questions, Part 1 - First Speaking Opportunities"
 author: sadukie
 date: "2026-06-09T08:13:50.000Z"
-description: "How Sadukie got into speaking and one piece of advice for a first-time speaker"
+description: "How did Sadukie get her first speaking opportunities, starting with a Linux user group in the 1990s? Plus one tip for first-time speakers."
 tags: conferences speaking
 image: /assets/images/2026-first-time-speaker/part-1-firsts.png
 ---

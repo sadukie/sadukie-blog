@@ -1,5 +1,6 @@
 ---
 title: "CodeMash 2022 Recap - Precompiler Days 1 and 2"
+date: "2022-01-18T08:00:00.000Z"
 description: "Sadukie recaps the CodeMash 2022 precompiler days - serverless solutions with Azure, a KidzMash session on ciphers and encryption, and learning feedback with LEGO."
 tags: conferences community
 image: /assets/images/categories/community.png

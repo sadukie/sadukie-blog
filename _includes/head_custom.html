@@ -49,7 +49,7 @@
   "url": {{ page.url | absolute_url | jsonify }},
   {% if site.author.picture %}"image": {{ site.author.picture | absolute_url | jsonify }},{% endif %}
   "jobTitle": "Software Architect",
-  "description": "Tech polyglot, software architect, educator, and community advocate who makes technology more approachable.",
+  "description": {{ site.data.authors.sadukie.bio_short | jsonify }},
   "sameAs": {{ site.social.links | jsonify }}
 }
 </script>

@@ -2,7 +2,7 @@
 title: "Veterans Day 2026 - About Vets Who Code"
 author: sadukie
 date: "2026-11-11T08:13:50.000Z"
-description: "This year, Sadukie's honorariums are going towards Vets Who Code, an organization that gives veterans and military spouses training in software engineering. Learn more about the group!"
+description: "This year, Sadukie's honorariums go to Vets Who Code, which trains veterans and military spouses in software engineering. Learn more about them!"
 tags: community
 image: /assets/images/2026-vets-who-code/dog-tags.png
 ---

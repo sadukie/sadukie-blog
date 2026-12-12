@@ -1,5 +1,6 @@
 ---
 title: "CodeMash 2022 Recap - Sessions Day 2"
+date: "2022-01-20T08:00:00.000Z"
 description: "Sadukie's takeaways from day 2 of CodeMash 2022 sessions, from performance tuning Azure Cosmos DB to trying out data science."
 tags: conferences community
 image: /assets/images/categories/community.png

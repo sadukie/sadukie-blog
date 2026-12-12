@@ -2,7 +2,7 @@
 title: "Is AI a Yes Man?"
 author: sadukie
 date: "2026-03-24T08:13:50.000Z"
-description: "I do not work well with yes men. I like people who can think for themselves. So when AI realizes it is wrong and tells me I'm right, I'm less likely to want to use AI. This is an explanation from some of the LLMs."
+description: "I don't work well with yes men, so when AI backs down and tells me I'm right, I trust it less. I asked several LLMs to explain why they do it."
 tags: ai
 image: /assets/images/2026-yes-man/yes-man.png
 ---

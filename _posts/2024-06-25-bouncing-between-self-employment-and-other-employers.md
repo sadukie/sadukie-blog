@@ -1,5 +1,6 @@
 ---
 title: "Bouncing Between Self-Employment and Other Employers"
+date: "2024-06-25T08:00:00.000Z"
 description: "Since 2011, Sadukie has bounced between self-employment and working for employers. Here are the reasons she makes each move and what her current setup looks like."
 tags: careers
 ---

@@ -2,7 +2,7 @@
 title: "Dear Me: You Will Be the Representation"
 author: sadukie
 date: "2026-12-08T08:13:50.000Z"
-description: "A letter to the grade-school girl who loved programming but couldn't imagine becoming a programmer - about legitimacy, surviving harassment, being the representation she never had, and why we're still here."
+description: "A letter to the grade-school girl who loved programming but couldn't picture becoming a programmer - about legitimacy, harassment, and representation."
 tags: careers community life
 image: /assets/images/2026-dear-me/dear-me.png
 ---

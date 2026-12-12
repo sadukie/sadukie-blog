@@ -1,5 +1,6 @@
 ---
 title: "CodeMash 2022 Recap - Sessions Day 1"
+date: "2022-01-19T08:00:00.000Z"
 description: "Sadukie's takeaways from day 1 of CodeMash 2022 sessions, including dark UX patterns and the four POUR principles of web accessibility."
 tags: conferences community
 image: /assets/images/categories/community.png

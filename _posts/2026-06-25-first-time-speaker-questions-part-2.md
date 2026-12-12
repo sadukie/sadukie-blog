@@ -2,7 +2,7 @@
 title: "First-Time Speaker Questions, Part 2 - The Secrets of Submitting Talks"
 author: sadukie
 date: "2026-06-25T08:13:50.000Z"
-description: "In this episode of first-time speaker questions, Sadukie shares insights on submitting talks."
+description: "In this episode of first-time speaker questions, Sadukie shares insights on submitting talks - including real rejections and selection tips."
 tags: conferences speaking
 image: /assets/images/2026-first-time-speaker/part-2-submissions.png
 ---

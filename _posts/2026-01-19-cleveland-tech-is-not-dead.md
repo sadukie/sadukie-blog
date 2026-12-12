@@ -2,7 +2,7 @@
 title: "Cleveland Tech is not Dead!"
 author: sadukie
 date: "2026-01-19T08:13:50.000Z"
-description: "Someone at CodeMash told me that the Cleveland tech scene is dead. Oddly enough, it isn't."
+description: "Someone at CodeMash told me the Cleveland tech scene is dead. Oddly enough, it isn't! Here are the Northeast Ohio groups still meeting up."
 tags: community
 image: /assets/images/2026-cleveland-tech/cleveland-tech-not-dead.png
 ---

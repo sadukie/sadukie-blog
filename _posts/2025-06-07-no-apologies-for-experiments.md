@@ -1,5 +1,6 @@
 ---
 title: No Apologies for Experiments
+date: "2025-06-07T08:00:00.000Z"
 description: "Learn why you shouldn't apologize when experiments fail. Discover how failure is a natural part of experimentation and how learning from it can drive progress."
 tags: careers
 image: /assets/images/no-apologies-for-experiments/for-science.png

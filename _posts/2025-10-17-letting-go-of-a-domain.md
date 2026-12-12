@@ -2,7 +2,7 @@
 title: "Letting Go of a Domain"
 author: sadukie
 date: "2025-10-17T08:13:50.000Z"
-description: "Because friends keep reaching out, be aware that Coding Geekette is gone."
+description: "Because friends keep reaching out: yes, I let the Coding Geekette domain lapse. Here's why this former domain hoarder has no regrets."
 tags: careers
 image: /assets/images/letting-go-of-a-domain/coding-geekette-script-logo.png
 ---
