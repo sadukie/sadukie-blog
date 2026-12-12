@@ -12,7 +12,7 @@ What a wonderful day at [World Usability Day 2026 hosted by UX Akron](https://ww
 
 I was thrilled to share my "Beyond the Prompt" presentation (also a [blog series on the NimblePros blog](https://blog.nimblepros.com/series/beyond-the-prompt/)) - because an AI failure is rarely just a prompt engineering problem and is more commonly a systems architecture problem. I will be recording it and getting it up on the [NimblePros YouTube channel](https://youtube.com/@nimblepros) here in the next week or so.
 
-Then, I got to catch [Jason Hong](https://www.cs.cmu.edu/~jasonh/)'s present on "The Promise and Peril of AI for Products". This was a great talk that hit on similar points that I did, coming from a different approach! If you ever get a chance to catch one of his talks, do it! His energy and excitement comes out clearly in his presentation!
+Then, I got to catch [Jason Hong](https://www.cs.cmu.edu/~jasonh/)'s presentation on "The Promise and Peril of AI for Products". This was a great talk that hit on similar points that I did, coming from a different approach! If you ever get a chance to catch one of his talks, do it! His energy and excitement comes out clearly in his presentation!
 
 Then, there was a word from our sponsors. Special thanks to [Tri-C's School of Creative Arts](https://www.tri-c.edu/programs/creative-arts/visual-communications/index.html) and Eric Vaughn for their support. Also thanks to [AI Catalyst Institute](https://aicatalystinstitute.com/) for sponsoring the event and giving away some neat UX and AI content-related books!
 
