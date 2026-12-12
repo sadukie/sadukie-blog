@@ -9,7 +9,7 @@ image_alt: "A dumpster engulfed in flames against a black background"
 
 This has been a week of Mondays.
 
-Knowing that a friend is separated from his wife and young sons, kept in an ICE facility, while they navigate the chaos of his immigration status. While we can help them raise funds, it's still hard knowing they are apart. Rami was one of my favorite guys to talk with on the IT admin side of things - from general geeking out to getting really good advice on some tough things. When we had a horrible situation happen in the office, Rami was the one I talked with because I felt horrible and knew he would have the advice I needed, even if it wasn't what I wanted to hear. He always had my back. I'm worried for him.
+Knowing that a friend is separated from his wife and young sons, kept in an ICE facility, while they navigate the chaos of his immigration status. While we can help them raise funds, it's still hard knowing they are apart. _(Update: The GoFundMe fundraiser for Rami's family has since closed.)_ Rami was one of my favorite guys to talk with on the IT admin side of things - from general geeking out to getting really good advice on some tough things. When we had a horrible situation happen in the office, Rami was the one I talked with because I felt horrible and knew he would have the advice I needed, even if it wasn't what I wanted to hear. He always had my back. I'm worried for him.
 
 The smell of death - suspecting a mouse that we can't find. The markings on the trap indicate a struggle. We can't smell it in the house. But it's strong right outside the front door.
 
