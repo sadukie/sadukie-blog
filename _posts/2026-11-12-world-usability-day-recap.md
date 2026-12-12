@@ -8,7 +8,7 @@ image: /assets/images/2026-world-usability-day/lineup.png
 image_alt: "Recap of World Usability Day 2026: a timeline of the day's talks, from Beyond the Prompt to Cutting Tokens, Cutting Carbon"
 ---
 
-What a wonderful day at World Usability Day 2026 hosted by UX Akron!
+What a wonderful day at [World Usability Day 2026 hosted by UX Akron](https://www.uxakron.com/2026/08/01/world-usability-day-2026/)!
 
 I was thrilled to share my "Beyond the Prompt" presentation - because an AI failure is rarely just a prompt engineering problem and is more commonly a systems architecture problem. I will be recording it and getting it up on the NimblePros channel here in the next week or so.
 
