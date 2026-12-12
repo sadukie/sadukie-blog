@@ -643,6 +643,23 @@ aside#sidebar a {
     }
 }
 
+.key-takeaways {
+    margin: 1em 0 1.5em;
+    padding: 0.75em 1em;
+    border: 1px solid #ccc;
+    border-left: 4px solid darkslateblue;
+    border-radius: 6px;
+}
+
+.key-takeaways h2 {
+    margin: 0 0 0.25em;
+    font-size: 1.15rem !important;
+}
+
+.key-takeaways ul {
+    margin: 0;
+}
+
 .related-posts {
     margin-top: 2em;
     padding-top: 1em;

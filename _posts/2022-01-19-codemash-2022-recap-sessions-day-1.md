@@ -5,6 +5,10 @@ description: "Sadukie's takeaways from day 1 of CodeMash 2022 sessions, includin
 tags: conferences community
 image: /assets/images/categories/community.jpg
 image_alt: "Colorful wooden meeple game pieces gathered in a loose circle"
+takeaways:
+  - "Web accessibility rests on four principles, **POUR**: Perceivable, Operable, Understandable, and Robust. WCAG level AA is the practical target."
+  - "Don't reach for ARIA first. Use semantic HTML, keep `tabindex` to `0` or `-1`, and test with tools like axe by Deque."
+  - "Dark UX patterns, such as fake prizes, modals with no way out, and guilt-trip opt-outs, trick users. Recognizing them is the first step to avoiding them in your own designs."
 ---
 
 These are the sessions that I caught on the first day of sessions at CodeMash 2022.

@@ -6,6 +6,20 @@ description: "How did Sadukie get her first speaking opportunities, starting wit
 tags: conferences speaking
 image: /assets/images/2026-first-time-speaker/part-1-firsts.png
 image_alt: "First Speaking Opportunities: a spotlit microphone atop stair steps labeled co-presenting, as a team, and first solo talk"
+# FAQs render in the "Quick answers" section and emit FAQPage structured data.
+faqs:
+  - question: "How did you get your first speaking opportunity?"
+    answer: >-
+      In the late 1990s, my friend Nivex asked me to co-present with him on the
+      Samba Web Administration Tool (SWAT) at the Toledo Area Linux Users Group.
+      Later that year I presented as part of a team at OOPSLA '99. A couple of
+      months after that, I gave my first solo talk, on Squeak, back at the Linux
+      users group.
+  - question: "What's the one piece of advice you'd give a first-time speaker?"
+    answer: >-
+      Find a good mentor who will guide you, make introductions when possible,
+      and challenge you. You don't have to go it alone.
+      [MoreSpeakers.com](https://morespeakers.com/) is a great place to find one.
 ---
 
 I was talking with my husband, and he mentioned he was prompted with these questions:
@@ -15,7 +29,7 @@ I was talking with my husband, and he mentioned he was prompted with these quest
 
 So this gets me thinking...
 
-## First Speaking Opportunit(y/ies)
+## How Did I Get My First Speaking Opportunit(y/ies)?
 
 So I have a lot of "speaker firsts" in a short period of time - bear with me.
 
@@ -24,10 +38,14 @@ So I have a lot of "speaker firsts" in a short period of time - bear with me.
 - One of the neat things I saw at OOPSLA '99 was a presentation on Squeak, so I did my **first solo presentation** a couple months later (still late 1990s) at the Toledo Area Linux Users Group on Squeak!
 ![Car and Steer! Sadukie's first Squeak demo](/assets/images/speaking/CarNSteer.jpg){: width="1149" height="864" loading="lazy" decoding="async"}
 
-## One Piece of Advice for a First-Time Speaker
+## What Is One Piece of Advice for a First-Time Speaker?
 
 Just one piece?! Just one?!
 
 Find a good mentor who will guide you, make introductions when possible, and challenge you. You don't have to go it alone - there are so many of us out there who enjoy speaking and who also enjoy mentoring others.
 
 Not sure where to start? Check out [MoreSpeakers.com](https://morespeakers.com/)! If you want me to mentor you, [check out my profile](https://morespeakers.com/Profile?id=5bd87481-4b12-4042-a362-b47bbde39150)!
+
+## Quick Answers
+
+{% include components/faqs.html faqs=page.faqs %}

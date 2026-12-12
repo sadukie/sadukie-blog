@@ -5,6 +5,10 @@ description: "Sadukie's takeaways from day 2 of CodeMash 2022 sessions, from per
 tags: conferences community
 image: /assets/images/categories/community.jpg
 image_alt: "Colorful wooden meeple game pieces gathered in a loose circle"
+takeaways:
+  - "Azure Cosmos DB performance starts with the right partition key. Include it in your queries, use partial document updates, and tune your indexes."
+  - "Machine learning covers many tasks, including regression, classification, clustering, anomaly detection, forecasting, and recommendations. You can start small with Azure tooling."
+  - "Self-care alone won't cure burnout. Recovery takes boundaries between work and life, meaningful work, and time to heal."
 ---
 
 There were 2 days of precompiler (workshop) sessions and 2 days of conference talks at CodeMash. These are my tales from day 2 of conference talks.

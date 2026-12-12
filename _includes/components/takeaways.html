@@ -1,0 +1,15 @@
+{%- comment -%}
+  Renders a short "Key takeaways" summary near the top of a post.
+  Usage: set `takeaways:` in a post's front matter to a list of Markdown strings.
+  Keep it to 2-4 items so it reads as a quick answer, not a second post.
+{%- endcomment -%}
+{%- if page.takeaways and page.takeaways.size > 0 %}
+<aside class="key-takeaways" aria-labelledby="key-takeaways-heading">
+  <h2 id="key-takeaways-heading">Key takeaways</h2>
+  <ul>
+  {%- for item in page.takeaways %}
+    <li>{{ item | markdownify | remove: '<p>' | remove: '</p>' | strip }}</li>
+  {%- endfor %}
+  </ul>
+</aside>
+{%- endif %}

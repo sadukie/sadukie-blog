@@ -5,6 +5,34 @@ description: "Want your own internal ChatGPT? Learn how I ran Open WebUI bundled
 tags: ai
 image: /assets/images/running-openwebui-and-ollama-in-portainer/llama-container.png
 image_alt: "A llama stepping out of an open shipping container into a mountain landscape"
+takeaways:
+  - "The `ghcr.io/open-webui/open-webui:ollama` image bundles Open WebUI and Ollama, so one `docker run` command gets you a private, ChatGPT-style chat site."
+  - "In Portainer, deploy the same setup as a **Stack** using the docker-compose equivalent. `runtime: nvidia` plus `NVIDIA_VISIBLE_DEVICES=all` stands in for `--gpus=all`."
+  - "The bundle ships with no models. Pull one (such as `mistral-small`) from **Admin Panel** > **Settings** > **Models** before you can chat."
+howto:
+  name: "Run Open WebUI + Ollama in Portainer"
+  description: "Deploy the bundled Open WebUI + Ollama image as a Portainer stack, then pull a model so you can chat with an LLM at home."
+  tools:
+    - Portainer
+    - Docker
+    - NVIDIA GPU
+  steps:
+    - name: "Log into Portainer"
+      text: "Log into your Portainer server."
+    - name: "Add a stack"
+      text: "Go to **Stacks** > **+ Add Stack** and give the stack a name."
+    - name: "Paste the compose file"
+      text: "Paste the docker-compose YAML for the `ghcr.io/open-webui/open-webui:ollama` image into the editor, including `runtime: nvidia` and `NVIDIA_VISIBLE_DEVICES=all` for GPU access."
+    - name: "Deploy the stack"
+      text: "Select **Deploy the stack**."
+    - name: "Create the admin account"
+      text: "Open Open WebUI (for example, http://localhost:3000) and create the first account. This becomes the admin account."
+    - name: "Open the model settings"
+      text: "Select your profile icon, then **Admin Panel** > **Settings** > **Models**, and select the **Manage Models** download icon."
+    - name: "Pull a model"
+      text: "Under **Pull a model from Ollama.com**, enter a model tag such as `mistral-small` and select the download button."
+    - name: "Start chatting"
+      text: "Start a new chat, select the model, and prompt it."
 ---
 
 Recently, my husband decided to explore running [Portainer](https://portainer.io) to learn about containers. Since we're both on container adventures at the moment, we're both working with containers on Portainer.
@@ -13,7 +41,7 @@ For me, I wanted to set up something like an internal ChatGPT. I am aware of [Ol
 
 This morning, I loaded OpenWebUI + Ollama in Portainer, and I want to share my adventures.
 
-## It Started with One Command
+## How Do You Run Open WebUI + Ollama with One Command?
 
 I was reading through Open WebUI and found the [Open WebUI Bundled with Ollama](https://docs.openwebui.com/#open-webui-bundled-with-ollama). When I see them bundled, that means that I most likely will have little configuration on my part! This is the  command that let me run both of these together with minimal work on my part:
 
@@ -35,7 +63,7 @@ Let's talk about what's going on:
 
 I run this locally, as I have a laptop that was spec-ed out to run AI and ML loads. At the time I bought this machine a few years ago, I was working on my data bootcamp that did address some AI and ML things. So I have a GPU setup that works well for this.
 
-## Running in Portainer
+## How Do You Run It in Portainer?
 
 Learning Portainer has been quite an adventure, since I already spend a lot of time in Docker Desktop locally. Where we might use docker-compose, they call that feature **Stacks**.
 
@@ -79,7 +107,7 @@ This is how I deployed Open WebUI + Ollama in Portainer:
 
 And now I have Open WebUI + Ollama running locally!  But wait... this isn't enough.
 
-## Adding Models for Open WebUI
+## How Do You Add Models to Open WebUI?
 
 By default, Open WebUI + Ollama does not have any bundles installed. So you'll need to get your own models. They make this easy!
 

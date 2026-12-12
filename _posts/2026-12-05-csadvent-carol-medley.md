@@ -6,6 +6,10 @@ description: "For C# Advent 2026, Sadukie sings through C# 15 one carol at a tim
 tags: cs-advent dotnet csharp
 image: /assets/images/2026-csadvent/carol-medley.jpg
 image_alt: "A C# 15 Carol Medley: a music staff in C# major with notes labeled union, closed, with, break and this, on a snowy night background"
+takeaways:
+  - "C# 15 ships with .NET 11 and adds union types and `closed` class hierarchies. Both give you exhaustive `switch` checks, so the compiler warns you about any case you forget."
+  - "Smaller additions: `with(...)` passes constructor arguments into collection expressions, labeled `break`/`continue` jump out of nested loops, and `extension` blocks can now declare indexers."
+  - "The memory safety work is the one preview feature in C# 15. It needs `<LangVersion>preview</LangVersion>` and its design is still changing."
 ---
 
 Every year, C# Advent comes around, and every year, I find a way to make it a little ridiculous. Matt Groves set the tone with [The 12 Days of C# Advent](https://youtu.be/D4udjhRjW4o?si=whw9yBv2f667c-0D) - go watch it, I'll wait. 🎶 Now that you've got a carol stuck in your head, let's keep the music going!

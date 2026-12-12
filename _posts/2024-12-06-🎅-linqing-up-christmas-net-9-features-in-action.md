@@ -4,6 +4,10 @@ date: "2024-12-06T08:00:00.000Z"
 description: "A holiday-themed C# Advent tour of the new LINQ methods in .NET 9 - Index, CountBy, and AggregateBy - with Santa, his reindeer, and his toy inventory."
 permalink: "/2024/12/06/🎅-linqing-up-christmas-net-9-features-in-action"
 tags: cs-advent dotnet csharp
+takeaways:
+  - ".NET 9 adds three LINQ methods: `Index` returns each item with its position, `CountBy` counts items per key, and `AggregateBy` runs a custom aggregate per key."
+  - "`CountBy` and `AggregateBy` replace common `GroupBy` + `Select` patterns with a single call."
+  - "`AggregateBy` isn't just for sums. Its seed can be a string or a tuple, so you can find things like the longest name or the most expensive item per category."
 ---
 
 In November 2024, Microsoft released .NET 9 and C# 13. There are all sorts of gifts for .NET developers in this release. Today, I want to share one of my favorite ones – the LINQ updates! What better way to share news at this time of year but with a holiday theme – and especially as this post is a part of C# Advent!
