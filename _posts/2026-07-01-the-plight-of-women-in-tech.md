@@ -14,7 +14,7 @@ This isn't just about human behavior anymore. We’re now facing algorithmic gas
 
 I recently snapped at someone I considered close, and frankly, I’m still reeling. While I'm frustrated that I snapped at them and destroyed trust, I am still frustrated that my words get twisted, my experiences invalidated, and I still get portrayed as the sole bad guy. 😩 This is unacceptable. This isn’t about blame; it's about recognizing the cumulative impact of all these behaviors - human and technological - that systematically erode our confidence and professional standing. It’s exhausting being consistently underestimated.
 
-Let's be clear: leaving tech is happening because of this culture. A friend is starting a flower farm, another a bookstore, and one works in their art studio. They've chosen paths free from this ongoing devaluation. 
+Let's be clear: leaving tech is happening because of this culture. In Accenture and Girls Who Code's [Resetting Tech Culture](https://www.accenture.com/content/dam/accenture/final/a-com-migration/pdf/pdf-136/accenture-resetting-tech-culture.pdf) research, [company culture was the top reason](https://newsroom.accenture.com/news/2020/new-research-from-accenture-and-girls-who-code-outlines-steps-to-double-the-number-of-women-in-technology-in-10-years) women gave for leaving tech. A friend is starting a flower farm, another a bookstore, and one works in their art studio. They've chosen paths free from this ongoing devaluation. 
 
 
 💡 If you’re in a position of influence - listen more than you speak, amplify female voices, and actively challenge these seemingly harmless interactions and demand accountability from the systems used to evaluate our work. We deserve to be heard, respected, and valued for our contributions.

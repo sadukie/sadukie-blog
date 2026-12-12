@@ -59,7 +59,7 @@ While I don’t spend as much time in the web development realm nowadays, I find
 
 ## Where has Jane Gone?
 
-Of all the talks I looked at during the speaker selection phase, this was one I really wanted to see. While there’s the question of why aren’t there women in tech, we also have the problem of retention. Statistics show that retention of women in tech over 35 years old is a big problem. Karen Linden shared with us many of the pain points she has experienced in her career as well as what others have experienced.
+Of all the talks I looked at during the speaker selection phase, this was one I really wanted to see. While there’s the question of why aren’t there women in tech, we also have the problem of retention. [Statistics show](https://www.accenture.com/content/dam/accenture/final/a-com-migration/pdf/pdf-136/accenture-resetting-tech-culture.pdf) that retention of women in tech over 35 years old is a big problem. Karen Linden shared with us many of the pain points she has experienced in her career as well as what others have experienced.
 
 ```
 Looking forward to this talk about where women in tech have gone. #CodeMash pic.twitter.com/8rWdVFlUMX
