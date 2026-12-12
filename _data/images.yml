@@ -158,28 +158,10 @@
 /assets/images/engineering-paths/winding-path-in-forest.png:
   height: 320
   width: 320
-/assets/images/geometry-dash/level-complete.png:
-  height: 1238
-  width: 1645
-/assets/images/geometry-dash/player.png:
-  height: 1238
-  width: 1645
-/assets/images/geometry-dash/rampage-secondary-colo.png:
-  height: 1238
-  width: 1645
-/assets/images/geometry-dash/stats.png:
-  height: 1238
-  width: 1645
 /assets/images/goals-for-2026/goals-2026.png:
   height: 630
   thumb: /assets/images/goals-for-2026/goals-2026-600w.jpg
   width: 1200
-/assets/images/headshots/StirTrek-SarahDutkiewicz.png:
-  height: 2250
-  width: 1650
-/assets/images/headshots/it-depends-sadukie-top.png:
-  height: 942
-  width: 1457
 /assets/images/headshots/sadukie-headshot-2023.png:
   height: 610
   width: 550
@@ -240,9 +222,6 @@
 /assets/images/stained-glass-sunflowers-field-cropped.jpeg:
   height: 633
   width: 1600
-/assets/images/stained-glass-sunflowers-field.jpeg:
-  height: 1024
-  width: 1792
 /assets/images/tumbling-e-developer/extended-e.png:
   height: 259
   width: 540
