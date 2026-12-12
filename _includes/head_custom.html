@@ -55,7 +55,63 @@
 </script>
 {% endif %}
 
+{% comment %}
+  Full BlogPosting (replaces jekyll-seo-tag's, which head.html strips on posts).
+  dateModified uses last_modified_at from front matter, else the publish date.
+  Publisher is a Person (no `logo`: schema.org only allows it on Organization).
+  See issue #6.
+{% endcomment %}
 {% if page.collection == "posts" %}
+{%- assign post_author = site.data.authors[page.author] | default: site.data.authors.sadukie %}
+{%- assign post_image = page.image | default: site.logo %}
+{%- assign post_image_size = site.data.images[post_image] %}
+{%- assign post_modified = page.last_modified_at | default: page.date %}
+{%- assign post_tags = page.tags | default: empty %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": {{ page.title | jsonify }},
+  "description": {{ page.description | default: page.excerpt | strip_html | strip | jsonify }},
+  "url": {{ page.url | absolute_url | jsonify }},
+  "mainEntityOfPage": { "@type": "WebPage", "@id": {{ page.url | absolute_url | jsonify }} },
+  "datePublished": {{ page.date | date_to_xmlschema | jsonify }},
+  "dateModified": {{ post_modified | date_to_xmlschema | jsonify }},
+  "inLanguage": {{ site.lang | default: "en-US" | jsonify }},
+  {%- if post_image %}
+  "image": {
+    "@type": "ImageObject",
+    "url": {{ post_image | absolute_url | jsonify }}
+    {%- if post_image_size %},
+    "width": {{ post_image_size.width }},
+    "height": {{ post_image_size.height }}
+    {%- endif %}
+  },
+  {%- endif %}
+  {%- if post_tags.size > 0 %}
+  "keywords": {{ post_tags | join: ", " | jsonify }},
+  "articleSection": {{ post_tags.first | jsonify }},
+  {%- endif %}
+  "wordCount": {{ content | strip_html | number_of_words }},
+  "author": {
+    "@type": "Person",
+    "name": {{ post_author.name | jsonify }},
+    "url": {{ post_author.url | default: "/about-me/" | absolute_url | jsonify }}
+  },
+  "publisher": {
+    "@type": "Person",
+    "name": {{ site.author.name | jsonify }},
+    "url": {{ "/about-me/" | absolute_url | jsonify }},
+    "image": {{ site.author.picture | absolute_url | jsonify }},
+    "sameAs": {{ site.social.links | jsonify }}
+  },
+  "isPartOf": {
+    "@type": "Blog",
+    "name": {{ site.title | jsonify }},
+    "url": {{ "/" | absolute_url | jsonify }}
+  }
+}
+</script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
