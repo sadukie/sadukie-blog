@@ -6,8 +6,8 @@ tags: conferences community
 image: /assets/images/categories/community.jpg
 image_alt: "Colorful wooden meeple game pieces gathered in a loose circle"
 takeaways:
-  - "Web accessibility rests on four principles, **POUR**: Perceivable, Operable, Understandable, and Robust. WCAG level AA is the practical target."
-  - "Don't reach for ARIA first. Use semantic HTML, keep `tabindex` to `0` or `-1`, and test with tools like axe by Deque."
+  - "Web accessibility rests on four principles, **POUR**: Perceivable, Operable, Understandable, and Robust. [WCAG level AA](https://www.w3.org/WAI/WCAG22/Understanding/conformance#levels) is the practical target."
+  - "Don't reach for ARIA first. Use semantic HTML, keep `tabindex` to `0` or `-1`, and test with tools like [axe by Deque](https://www.deque.com/axe/devtools/)."
   - "Dark UX patterns, such as fake prizes, modals with no way out, and guilt-trip opt-outs, trick users. Recognizing them is the first step to avoiding them in your own designs."
 ---
 
@@ -29,7 +29,7 @@ Do you really think you are the millionth visitor to this site? There are only 1
 
 Homer Gaines is one of the folks I follow with regards to accessibility on the web, so I was excited to catch an in-person session. He mentioned that accessibility is an EVERYONE issue, showing the various guidelines and laws from organizations throughout the world. He also pointed out that not all disabilities are visible, with nods to cognitive disabilities and long COVID. Homer also pointed out how lawsuits help to push for accessibility in desktop and mobile environments.
 
-The four principles of web accessibility – remembered by the acronym POUR – are:
+The [four principles of web accessibility](https://www.w3.org/WAI/WCAG22/Understanding/intro#understanding-the-four-principles-of-accessibility) – remembered by the acronym POUR – are:
 
 - **P**erceivable
 - **O**perable
@@ -49,11 +49,11 @@ Applying Empathy:
 — Sarah Dutkiewicz (@sadukie) January 13, 2022
 ```
 
-- A is the bare minimum, and AAA is the most you can do – sometimes overkill. Achieving AA for accessibility is the sweet spot.
+- A is the bare minimum, and AAA is the most you can do – sometimes overkill. Achieving [AA](https://www.w3.org/WAI/WCAG22/Understanding/conformance#levels) for accessibility is the sweet spot.
 - The number one rule for ARIA is to not use it unless you really know what you’re doing. It is easy to try to take an ARIA-first approach and still have an inaccessible site. He told us a story of a place that took an ARIA-first approach and failed the keyboard test of accessibility.
 - Tabindex values are much simpler – 0 to be in the tab ordering and -1 to be removed from the tab ordering. Let the browser handle the ordering.
 - Take advantage of semantic markup, as it works well with accessibility.
-- The first tool he recommended for accessibility scans is AXE by Deque for automated accessibility testing.
+- The first tool he recommended for accessibility scans is [AXE by Deque](https://www.deque.com/axe/devtools/) for automated accessibility testing.
 
 While I don’t spend as much time in the web development realm nowadays, I find it important to keep learning these skills as I never know when I will get back into it.
 
