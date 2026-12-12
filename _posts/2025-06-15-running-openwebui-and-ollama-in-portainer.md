@@ -81,9 +81,7 @@ services:
     volumes:
       - ollama:/root/.ollama
       - open-webui:/app/backend/data
-    deploy:
-      restart_policy:
-        condition: always
+    restart: always
     runtime: nvidia
     environment:
       - NVIDIA_VISIBLE_DEVICES=all
