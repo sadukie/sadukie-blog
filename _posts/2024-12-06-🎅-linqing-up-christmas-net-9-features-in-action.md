@@ -10,11 +10,11 @@ takeaways:
   - "`AggregateBy` isn't just for sums. Its seed can be a string or a tuple, so you can find things like the longest name or the most expensive item per category."
 ---
 
-In November 2024, Microsoft released .NET 9 and C# 13. There are all sorts of gifts for .NET developers in this release. Today, I want to share one of my favorite ones – the LINQ updates! What better way to share news at this time of year but with a holiday theme – and especially as this post is a part of C# Advent!
+In November 2024, Microsoft [released .NET 9](https://devblogs.microsoft.com/dotnet/announcing-dotnet-9/) and C# 13. There are all sorts of gifts for .NET developers in this release. Today, I want to share one of my favorite ones – the [LINQ updates](https://learn.microsoft.com/en-us/dotnet/core/whats-new/dotnet-9/libraries#linq)! What better way to share news at this time of year but with a holiday theme – and especially as this post is a part of [C# Advent](https://csadvent.christmas)!
 
 ## Index: Ranking Santa's Reindeer for the Big Night 🦌
 
-The first method I want to point out is `Index`. It is a new method for `IEnumerable` collections and returns a tuple of `(int index, TSource item)`. Consider this block of code, which will output each reindeer and their position:
+The first method I want to point out is [`Index`](https://learn.microsoft.com/en-us/dotnet/api/system.linq.enumerable.index). It is a new method for `IEnumerable` collections and returns a tuple of `(int index, TSource item)`. Consider this block of code, which will output each reindeer and their position:
 
 ```csharp
 var reindeerNames = new[] 
@@ -43,7 +43,7 @@ When you need to show positions of items within an IEnumerable, then Index is yo
 
 ## CountBy: Tallying Santa's Toy Inventory 🎁?
 
-The next method I want to mention is `CountBy`. This allows you to easily aggregate by a group and get the counts for that group.
+The next method I want to mention is [`CountBy`](https://learn.microsoft.com/en-us/dotnet/api/system.linq.enumerable.countby). This allows you to easily aggregate by a group and get the counts for that group.
 
 Consider this code that will get us the count for each of these presents:
 
@@ -74,7 +74,7 @@ Use `CountBy` when it comes to counting in groups.
 
 ## AggregateBy: Weighing the Sleigh for Christmas Eve 🛷
 
-The last method I want to mention for LINQ in .NET 9 is `AggregateBy`. This allows us to calculate aggregates over a grouping.
+The last method I want to mention for LINQ in .NET 9 is [`AggregateBy`](https://learn.microsoft.com/en-us/dotnet/api/system.linq.enumerable.aggregateby). This allows us to calculate aggregates over a grouping.
 
 In this sample, Santa wants to know the weights for the different types of toys on his sleigh.
 
@@ -181,3 +181,12 @@ Puzzle: 3D Castle Puzzle ($20.00)
 .NET 9's new LINQ features, like `CountBy`, `AggregateBy`, and `Index`, are gifts that keep on giving for developers. Just as St. Nicholas carefully organizes his toys, sleigh, and reindeer to ensure a magical holiday, these features help you streamline your data queries and improve code readability.
 
 Whether you're tallying toys, weighing sleighs, or finding the most expensive gift, these tools empower you to solve real-world problems with elegance and efficiency. So, unwrap these LINQ features in your next project and make your code shine brighter than Rudolph's nose! 🎅✨
+
+## References
+
+- [C# Advent](https://csadvent.christmas)
+- [Announcing .NET 9](https://devblogs.microsoft.com/dotnet/announcing-dotnet-9/)
+- [What's new in .NET libraries for .NET 9 - LINQ](https://learn.microsoft.com/en-us/dotnet/core/whats-new/dotnet-9/libraries#linq)
+- [`Enumerable.Index`](https://learn.microsoft.com/en-us/dotnet/api/system.linq.enumerable.index)
+- [`Enumerable.CountBy`](https://learn.microsoft.com/en-us/dotnet/api/system.linq.enumerable.countby)
+- [`Enumerable.AggregateBy`](https://learn.microsoft.com/en-us/dotnet/api/system.linq.enumerable.aggregateby)
