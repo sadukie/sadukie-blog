@@ -15,7 +15,7 @@ Let's acknowledge this: within huge, traditional corporations, sometimes that "s
 
 **The Rise of the T-Shaped Developer (and Beyond)**
 
-We need to shift our thinking.  We need to embrace the concept of the T-shaped developer. This isn't some new buzzword; it's a fundamentally smarter approach to problem-solving and career development. Think of it like this: you have deep, foundational knowledge in one area (the vertical part of the "T") *and* a broad understanding of related disciplines (the horizontal part). 
+We need to shift our thinking.  We need to embrace the concept of the [T-shaped developer](https://en.wikipedia.org/wiki/T-shaped_skills). This isn't some new buzzword; it's a fundamentally smarter approach to problem-solving and career development. Think of it like this: you have deep, foundational knowledge in one area (the vertical part of the "T") *and* a broad understanding of related disciplines (the horizontal part). 
 
 Personally, I'm not a T-shaped developer. And that's okay! I'll admit, I'm a bit of a chaotic polymath. I get a genuine thrill from diving into a *lot* of different areas. DevOps, database administration, reports generation, front-end work, UX work… honestly, it's a buffet of fascinating challenges, and I happily devour them all.  Creating a 3D model for printing? Crimping network cables? Those aren't in my wheelhouse.  My brain thrives on variety, and frankly, specialization feels limiting.
 

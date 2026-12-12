@@ -9,7 +9,7 @@ image_alt: "Tumbling E facing downwards with the labels scripting, auth(N/Z) and
 
 I'm in a Discord with a lot of friends that I've known for almost 20 years now. We're techies of all sorts. Some are job hunting, so we're talking about our careers, what we've done, and where we want to go.
 
-In my post [Why Engineers Need More Than One Road](https://sadukie.com/2025/06/14/why-engineers-need-more-than-one-road.html), I mentioned the T-shaped developer. I also mentioned that I'm not really one of those.
+In my post [Why Engineers Need More Than One Road](https://sadukie.com/2025/06/14/why-engineers-need-more-than-one-road.html), I mentioned the [T-shaped developer](https://en.wikipedia.org/wiki/T-shaped_skills). I also mentioned that I'm not really one of those.
 
 ## The Grown Up T-Shaped Developer
 
