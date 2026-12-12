@@ -1,6 +1,7 @@
 ---
 title:  "Sarah Broke It"
 description: "Sadukie broke her WordPress blog trying to update it. Here's why that turned out to be a good thing and led her to a static site on GitHub Pages."
+tags: content-creation
 ---
 
 How did I manage that? Have you met me?

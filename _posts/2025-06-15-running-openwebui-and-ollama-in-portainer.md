@@ -1,7 +1,7 @@
 ---
 title: "Running Open WebUI + Ollama in Portainer"
 description: "Learn how to run Open WebUI with Ollama in Portainer."
-tags: containers ai
+tags: ai
 image: /assets/images/running-openwebui-and-ollama-in-portainer/llama-container.png
 ---
 

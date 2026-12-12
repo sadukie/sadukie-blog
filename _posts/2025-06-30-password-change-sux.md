@@ -1,7 +1,7 @@
 ---
 title: "M365 Password Update Experience SUX"
 description: "How can we do better password update experiences? Read on!"
-tags: ux sux
+tags: ux
 image: /assets/images/password-reset-experience/blurred-laptop.png
 ---
 

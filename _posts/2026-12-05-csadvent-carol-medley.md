@@ -3,7 +3,7 @@ title: "C# Advent 2026 - A C# 15 Carol Medley"
 author: sadukie
 date: "2026-12-05T08:00:00.000Z"
 description: "For C# Advent 2026, Sadukie sings through C# 15 one holiday carol at a time - union types, closed hierarchies, collection expression arguments, labeled break and continue, and extension indexers."
-tags: cs-advent dotnet-11 csharp-15
+tags: cs-advent dotnet csharp
 image: /assets/images/2026-csadvent/carol-medley.png
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Musical Memories – Go-to Songs"
 description: "A trip to hear the Cleveland Orchestra play Raiders of the Lost Ark got Sadukie thinking about her go-to warm-up songs on clarinet, recorder, tin whistle, and more."
-tags: music musical-background music-theory
+tags: music
 image: /assets/images/categories/music.png
 ---
 

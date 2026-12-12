@@ -3,7 +3,7 @@ title: "On Writing a Book"
 author: sadukie
 date: "2025-12-08T08:13:50.000Z"
 description: "With the Anthropic Copyright lawsuit, this got some of us talking about writing a book. These are my stories."
-tags: careers
+tags: careers content-creation
 image: /assets/images/on-writing-a-book/laptop-for-writing.png
 ---
 
