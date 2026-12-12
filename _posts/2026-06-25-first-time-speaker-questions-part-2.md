@@ -64,7 +64,7 @@ Having served on many session selection teams - including CodeMash, Stir Trek, a
 
 I'm in a group with some international speaker friends. Someone mentioned the concept of a "conference scout". One of the conferences overseas has formal conference scouts who will go to other events in the community to scout talent for their conference. This is apparently a concept I had no clue of.
 
-Now, that said, having been organizing and speaking since 2008/2009-ish, I do a lot of abstract review for individuals, session reviewing for conferences, and scouting as well. However, I'm an independent, freelance "scout" type. When I go to conferences, I make it a point to choose a few talks where the topics are interesting and the speakers are unfamiliar to me - so that I can then recommend them to other events. For example, I caught Kelly's talk on the builder pattern at devUp and recommended some changes. I've since seen him present at CodeMash and [Stir Trek](https://www.youtube.com/watch?v=t2Z4tIXU89Q&list=PLaHMqLt8nxCwHLWI1LL3yKuAvgSj_EcUe&index=30) as well. I saw [Chris present on data pipelines at Stir Trek](https://www.youtube.com/watch?v=Dwg9FyWeezU&list=PLaHMqLt8nxCx3TgokegypUH5_K0_kVpXA&index=13), and now I'm super excited that he's presenting at Momentum as well!
+Now, that said, having been organizing and speaking since 2008/2009-ish, I do a lot of abstract review for individuals, session reviewing for conferences, and scouting as well. However, I'm an independent, freelance "scout" type. When I go to conferences, I make it a point to choose a few talks where the topics are interesting and the speakers are unfamiliar to me - so that I can then recommend them to other events. For example, I caught [Kelly Morrison's talk on the builder pattern](https://www.youtube.com/watch?v=t2Z4tIXU89Q) at devUp and recommended some changes. (His talk wasn't available through devUp, so that link goes to his Stir Trek recording.) I've since seen him present at CodeMash and Stir Trek as well. I saw [Chris Birie present on data pipelines at Stir Trek](https://www.youtube.com/watch?v=Dwg9FyWeezU&list=PLaHMqLt8nxCx3TgokegypUH5_K0_kVpXA&index=13), and now I'm super excited that he's presenting at Momentum as well!
 
 I don't know what the conference overseas looks for in their scouting adventures, as it is a conference I am unfamiliar with. However, when I'm scouting for other speakers for other conferences, this is what I'm looking at:
 
@@ -87,9 +87,9 @@ Yes, even experienced speakers have to prove why THEY are the right person to pr
 
 As I look at my Sessionize profile, I see an abstract I wrote in August 2025 that I never bothered submitting. The reason? One of my speaker friends already speaks on the topic, and he's EVERYWHERE! He's already established as a speaker who presents on this. So why would I stand out? (And yes, I do think this - even though I know some of you can answer that without hesitation.)
 
-Rest assured, I eventually figured out my own stance. I have since presented on decision records at 4 events - with .NET Conf 2025 being the first to pick up the topic!
+Rest assured, I eventually figured out my own stance. I have since presented on decision records at 4 events - with [.NET Conf 2025](https://www.youtube.com/watch?v=5Drb6a5beiA&t=20506s) being the first to pick up the topic!
 
-Sometimes, we just have to figure out our answer of "Why should I be the person they pick to speak on this?" befpre we get the confidence to put that talk out there.
+Sometimes, we just have to figure out our answer of "Why should I be the person they pick to speak on this?" before we get the confidence to put that talk out there.
 
 ## Conclusion
 
