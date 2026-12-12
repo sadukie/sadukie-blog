@@ -14,7 +14,7 @@ For those wondering where I stand on this...
 
 ## Not the First Multi-Kalahari Conference
 
-This isn't the first time a coding conference has gone to multiple Kalahari resorts. THAT Conference was the first to do that. They were in Wisconsin Dells for their first conferences, and they eventually expanded to the Round Rock Kalahari Resort in Texas. And yes, that's past tense.
+This isn't the first time a coding conference has gone to multiple Kalahari resorts. THAT Conference was the first to do that. They were in Wisconsin Dells for their first conferences, and they eventually expanded to the Round Rock Kalahari Resort in Texas. And yes, [that's past tense](https://thatconference.com/blog/its-time-we-took-a-pause/).
 
 ## If you build it, they will come.
 
