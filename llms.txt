@@ -19,8 +19,15 @@ sitemap: false
 - [Course Development]({{ "/" | absolute_url }}course-development.html): Courses and training
 - [In the Community]({{ "/" | absolute_url }}in-the-community.html): Talks, podcasts, and community work
 - [Recommended Reading]({{ "/" | absolute_url }}recommended-reading.html): Books and resources
+- [Tags]({{ "/tags/" | absolute_url }}): Posts grouped by topic
 - [Feed]({{ "/" | absolute_url }}feed.xml): Atom feed
 - [Sitemap]({{ "/" | absolute_url }}sitemap.xml): XML sitemap
+
+## Topics
+{%- assign tag_pages = site.pages | where: "layout", "tag" | sort: "title" %}
+{%- for tag_page in tag_pages %}
+- [{{ tag_page.title }}]({{ tag_page.url | absolute_url }}): {{ tag_page.description }}
+{%- endfor %}
 
 ## Posts
 {% for post in site.posts %}

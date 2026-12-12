@@ -1,0 +1,31 @@
+---
+layout: default
+---
+{%- comment -%}
+  Tag landing page. Each tag gets a small page in /tags/ with front matter:
+    layout: tag
+    tag: <the tag exactly as used in posts>
+    title / description / permalink: /tags/<tag>/
+  The page body is the tag's intro. Posts are listed newest first.
+{%- endcomment -%}
+{%- assign tag_posts = site.tags[page.tag] | default: empty -%}
+<div class="tag-intro">
+{{ content }}
+</div>
+
+<p class="tag-count">{{ tag_posts.size }} {% if tag_posts.size == 1 %}post{% else %}posts{% endif %} tagged <strong>{{ page.tag }}</strong></p>
+
+<ul class="tag-post-list">
+  {%- for post in tag_posts %}
+  <li>
+    <h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
+    <small><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %-d, %Y" }}</time></small>
+    {%- assign summary = post.description | default: post.excerpt | strip_html | normalize_whitespace | truncate: 220 %}
+    {%- if summary != "" %}
+    <p>{{ summary }}</p>
+    {%- endif %}
+  </li>
+  {%- endfor %}
+</ul>
+
+<p><a href="{{ '/tags/' | relative_url }}">Browse all tags</a></p>

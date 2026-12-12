@@ -1,11 +1,13 @@
+{%- assign tag_pages = site.pages | where: "layout", "tag" | sort: "title" -%}
 <details class="tag-index">
   <summary>Tags</summary>
-  {% for tag in site.tags %}
-    <h3>{{ tag[0] }}</h3>
-    <ul>
-      {% for post in tag[1] %}
-        <li><a href="{{ post.url }}">{{ post.title }}</a></li>
-      {% endfor %}
-    </ul>
-  {% endfor %}
+  <ul class="tag-index-list">
+    {%- for tag_page in tag_pages %}
+    {%- assign count = site.tags[tag_page.tag].size | default: 0 %}
+    {%- if count > 0 %}
+    <li><a href="{{ tag_page.url | relative_url }}">{{ tag_page.title }}</a> ({{ count }})</li>
+    {%- endif %}
+    {%- endfor %}
+  </ul>
+  <p><a href="{{ '/tags/' | relative_url }}">All tags</a></p>
 </details>
