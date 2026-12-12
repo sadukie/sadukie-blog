@@ -60,13 +60,13 @@ I call these the "Drunken Letters" CAPTCHAs because I think this is what it woul
 
 These are some of the many issues with this captcha:
 
-- **Poor accessibility**: Users with dyslexia, cognitive impairments, or low vision may have issues deciphering the warped text. It's also possible for some cognitive impairments to come with auditory processing issues - so the audio part does not "save them".
+- **Poor accessibility**: Users with dyslexia, cognitive impairments, or low vision may have issues deciphering the warped text. It's also possible for some cognitive impairments to come with auditory processing issues - so the audio part does not "save them". The W3C's [Inaccessibility of CAPTCHA](https://www.w3.org/TR/turingtest/) note covers these barriers in depth.
 - **High error rate**: Due to the distortion of the letters, it's easy for users to guess the CAPTCHA incorrectly multiple times.
 - **Cognitive load issues**: Users have to switch gears from their task (logging in, reseetting the password, signing up, etc.) to solve a visual puzzle. This interrupts flow and increases abandonment.
 
 ## Alternative CAPTCHAs
 
-There are plenty of other CAPTCHAs out there.
+There are plenty of other CAPTCHAs out there. The W3C's [Inaccessibility of CAPTCHA](https://www.w3.org/TR/turingtest/) note reviews many of these alternatives and their accessibility trade-offs.
 
 ### Distorted Text CAPTCHA
 - **Pros:**
@@ -109,7 +109,7 @@ There are plenty of other CAPTCHAs out there.
 - **Notes:**
   - Best suited for low-risk or low-security scenarios
 
-### Invisible CAPTCHA (e.g., reCAPTCHA v3)
+### Invisible CAPTCHA (e.g., [reCAPTCHA v3](https://developers.google.com/recaptcha))
 - **Pros:**
   - No user interaction required
   - Seamless and user-friendly
@@ -118,7 +118,8 @@ There are plenty of other CAPTCHAs out there.
   - Relies on behavioral tracking, which may raise privacy concerns
 - **Notes:**
   - Highly accessible when implemented correctly
+  - **Update:** Google has since moved reCAPTCHA to Google Cloud Fraud Defense. See the [Google Cloud Fraud Defense documentation](https://docs.cloud.google.com/recaptcha/docs).
 
-  ## Conclusion
+## Conclusion
 
-  When you have a good password update experience, you're probably not hearing the praises of how awesome it is. We need to be able to sing the praises of people who get it right. However, at the same time, when there are painful experiences, you can count on me to point out where they are and how we might be able to make it better. The password update experience in M365 has a lot of pain points. Maybe one day, I'll be able to write that it's a great experience. But, today is not that day.
+When you have a good password update experience, you're probably not hearing the praises of how awesome it is. We need to be able to sing the praises of people who get it right. However, at the same time, when there are painful experiences, you can count on me to point out where they are and how we might be able to make it better. The password update experience in M365 has a lot of pain points. Maybe one day, I'll be able to write that it's a great experience. But, today is not that day.
