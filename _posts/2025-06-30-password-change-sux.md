@@ -35,7 +35,7 @@ It looks like it went through on mobile - here come the emails. So let's update 
 
 ## Why a Password Reveal Button Matters
 
-A Password Reveal Button goes a long way. These are some of the benefits:
+A Password Reveal Button goes a long way. It's even in [NIST's Digital Identity Guidelines (SP 800-63B)](https://pages.nist.gov/800-63-4/sp800-63b.html), which say verifiers should offer an option to display the password while it's entered, because masked text entry is error-prone. These are some of the benefits:
 
 - **Reduced input errors**: Users can reduce the chance of submitting the typos.
 - **Improved accessibility**: This helps those with visual impairments or cognitive challenges to confirm that typing.
