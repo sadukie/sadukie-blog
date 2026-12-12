@@ -12,7 +12,7 @@ To all of you who've served in our military, thank you for your service. 🙏�
 
 I want you all to meet an organization that is getting veterans and military spouses software engineering training. Most coding bootcamps teach the basics. Vets Who Code builds production-ready software engineers. 👨‍💻👩‍💻
 
-Their 17-week [Software Engineering Accelerator](https://vetswhocode.io/programs/accelerator) doesn't just cover basic web dev - it arms veterans with a market-driven 375-topic curriculum spanning 8 core engineering domains:
+Their 17-week [Software Engineering Accelerator](https://vetswhocode.io/programs/accelerator) doesn't just cover basic web dev - it arms veterans with a market-driven 375-topic curriculum spanning 53 domains across 8 subjects, including:
 
 🚀 Production AI Engineering: LLM integration, vector embeddings, and streaming FastAPI routes
 
