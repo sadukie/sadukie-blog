@@ -9,6 +9,8 @@ redirect_from:
   - /2024/06/12/review-of-art-fear/
 ---
 
+![Cover of Art & Fear: Observations on the Perils (and Rewards) of Artmaking by David Bayles and Ted Orland](/assets/images/2024-art-fear/art-and-fear-cover.jpg){: width="277" height="400" decoding="async"}
+
 **Rating:** ⭐⭐⭐⭐⭐ (5 out of 5)
 
 I bought this book because of the story about the pottery class. [My boss](https://ardalis.com) told me to "ship more pots", and I get it! The entire book though gives a lot of insight into artmaking.
