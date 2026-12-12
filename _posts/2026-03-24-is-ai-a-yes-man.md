@@ -16,6 +16,8 @@ I ran into an issue with one today where I was getting those responses, so I jus
 
 These are the responses I got from different platforms and models.
 
+**Note**: _I asked each of these on March 24, 2026. The ChatGPT, Gemini, and Perplexity responses came from each platform's default model at that date and time. For the Open WebUI responses, the heading names the model._
+
 ## Gemma3 on Open WebUI
 
 That's a really interesting question! And a surprisingly common one people ask of large language models like me. The short answer is: **no, I'm not a "yes man."**
