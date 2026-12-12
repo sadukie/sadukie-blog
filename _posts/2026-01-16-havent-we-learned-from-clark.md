@@ -8,7 +8,7 @@ image: /assets/images/2026-learned-from-clark/learned-from-clark.png
 image_alt: "Haven't We Learned from Clark? A map card pairing a past route from Wisconsin Dells to Round Rock, Texas with a new one from Ohio to Virginia"
 ---
 
-Today, CodeMash announced CodeMash East. I wish them the best of luck.
+Today, [CodeMash announced CodeMash East](https://codemash.org/news/post/announcing-codemash-east1). I wish them the best of luck.
 
 For those wondering where I stand on this...
 
