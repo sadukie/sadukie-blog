@@ -6,13 +6,13 @@
     <div id="content-wrapper">
       <div class="inner clearfix">
         {% include components/sidebar-search.html %}
-        <section id="main-content">
+        <main id="main-content">
           {% if paginator.page == 1 or paginator == nil %}
             {{ content }}
           {% endif %}
           {% include components/posts.html posts=paginator.posts %}
           {% include components/pagination.html %}
-        </section>
+        </main>
 
         <aside id="sidebar">
           {% include components/sidebar.html %}

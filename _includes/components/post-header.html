@@ -1,6 +1,6 @@
 <h1 class="post-title">{{ page.title }}</h1>
 {%- assign post_author = site.data.authors[page.author] | default: site.author -%}
-<small>
+<small class="post-byline">
   By <a href="{{ '/about-me/' | relative_url }}" rel="author">{{ post_author.name }}</a>
   &middot; <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time>
   {%- if page.last_modified_at %}
@@ -8,10 +8,10 @@
   {%- endif %}
 </small>
 {% if page.tags and page.tags.size > 0 %}
-  <br /><small>Tags: </small>
+  <br /><span class="post-tags"><small>Tags: </small>
   {% for tag in page.tags %}
     <small><a href="{{ '/tags/' | append: tag | append: '/' | relative_url }}" rel="tag">{{ tag }}</a>{% unless forloop.last %}, {% endunless %}</small>
-  {% endfor %}
+  {% endfor %}</span>
 {% endif %}
 {%- comment -%}
   Show the post's featured image under the header, unless it's the site logo,

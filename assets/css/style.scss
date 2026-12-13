@@ -1,6 +1,10 @@
 ---
 ---
 
+// Darker than dodgerblue so text in it passes WCAG AA (4.5:1): about 5.4:1 on
+// lemonchiffon and 5.7:1 under white text. Dodgerblue stays for borders and outlines.
+$text-blue: #0b63ce;
+
 // Pacifico is self-hosted (SIL OFL, see /assets/fonts/OFL.txt) so the page
 // doesn't wait on a render-blocking Google Fonts stylesheet. head.html preloads the latin file.
 @font-face {
@@ -258,7 +262,7 @@ nav ul li a {
     width: auto;
     text-align: center;
     font-weight: bold;
-    color: dodgerblue !important;
+    color: $text-blue !important;
     padding: 5px;
     width: auto !important;
 }
@@ -273,7 +277,7 @@ nav ul li a {
 
 a h1,
 a .site-title {
-    color: dodgerblue !important;
+    color: $text-blue !important;
 }
 
 .post-title {
@@ -367,13 +371,16 @@ a .site-title {
 }
 
 .pagination-pages [aria-current="page"] {
-    background: dodgerblue;
+    background: $text-blue;
+    border-color: $text-blue;
     color: #fff;
     font-weight: bold;
 }
 
+// Grey text instead of opacity, so it stays readable (5.3:1 on white).
 .pagination-disabled {
-    opacity: 0.4;
+    color: #6b6b6b;
+    border-color: #6b6b6b;
     border-style: dashed;
 }
 
@@ -661,6 +668,18 @@ aside#sidebar a {
 
 .tag-index-list li {
     margin-bottom: 0.35em;
+}
+
+// Touch targets: links in lists and tag rows get at least 24px of height
+// (WCAG 2.5.8) instead of the 12px sidebar line height.
+aside#sidebar li a,
+aside#sidebar .tag-index > p a,
+.post-byline a,
+.post-tags a {
+    display: inline-block;
+    min-height: 24px;
+    padding: 4px 0;
+    line-height: 16px;
 }
 
 .author-bio {
