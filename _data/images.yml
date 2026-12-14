@@ -320,16 +320,10 @@
   height: 630
   thumb: /assets/images/2026-yes-man/yes-man-600w.jpg
   width: 1200
-/assets/images/categories/ai.png:
-  height: 320
-  width: 320
 /assets/images/categories/community.jpg:
   height: 1024
   thumb: /assets/images/categories/community-600w.jpg
   width: 1024
-/assets/images/categories/music.png:
-  height: 304
-  width: 304
 /assets/images/codemash-2026/codemash-day-1.jpg:
   height: 630
   thumb: /assets/images/codemash-2026/codemash-day-1-600w.jpg
@@ -347,12 +341,6 @@
 /assets/images/headshots/sadukie-headshot-2023.png:
   height: 610
   width: 550
-/assets/images/letting-go-of-a-domain/coding-geekette-script-logo.png:
-  height: 69
-  width: 298
-/assets/images/lightning-talk-on-kindness/despair-window.png:
-  height: 320
-  width: 320
 /assets/images/password-reset-experience/drunken-ai-captcha.png:
   height: 458
   width: 674
