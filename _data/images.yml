@@ -94,6 +94,10 @@
 /assets/images/2025-csadvent/registry-menu.png:
   height: 363
   width: 430
+/assets/images/2025-csadvent/st-nick-registry.png:
+  height: 630
+  thumb: /assets/images/2025-csadvent/st-nick-registry-600w.jpg
+  width: 1200
 /assets/images/2025-csadvent/stockings-by-a-fireplace.png:
   height: 320
   width: 320
@@ -108,6 +112,10 @@
 /assets/images/2025-in-review/cabin-campfire.jpg:
   height: 1200
   width: 903
+/assets/images/2025-in-review/camera-roll.jpg:
+  height: 630
+  thumb: /assets/images/2025-in-review/camera-roll-600w.jpg
+  width: 1200
 /assets/images/2025-in-review/morgan-county-bridge.jpg:
   height: 753
   width: 1000
@@ -120,6 +128,10 @@
 /assets/images/2025-in-review/sunflower-cake.jpg:
   height: 1200
   width: 903
+/assets/images/2025-letting-go-of-a-domain/balloon.png:
+  height: 630
+  thumb: /assets/images/2025-letting-go-of-a-domain/balloon-600w.jpg
+  width: 1200
 /assets/images/2025-lightning-talk-on-kindness/glimmer-of-hope.png:
   height: 630
   thumb: /assets/images/2025-lightning-talk-on-kindness/glimmer-of-hope-600w.jpg
@@ -131,6 +143,10 @@
 /assets/images/2025-not-supposed-to-be-here/stepping-down.png:
   height: 630
   thumb: /assets/images/2025-not-supposed-to-be-here/stepping-down-600w.jpg
+  width: 1200
+/assets/images/2025-on-writing-a-book/tech-edit.jpg:
+  height: 630
+  thumb: /assets/images/2025-on-writing-a-book/tech-edit-600w.jpg
   width: 1200
 /assets/images/2025-password-change-sux/password-field.png:
   height: 630
