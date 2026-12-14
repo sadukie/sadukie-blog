@@ -9,7 +9,7 @@ redirect_from:
   - /2024/06/12/review-of-art-fear/
 ---
 
-![Cover of Art & Fear: Observations on the Perils (and Rewards) of Artmaking by David Bayles and Ted Orland](/assets/images/2024-art-fear/art-and-fear-cover.jpg){: width="277" height="400" decoding="async"}
+![Cover of Art & Fear: Observations on the Perils (and Rewards) of Artmaking by David Bayles and Ted Orland](/assets/images/2024-art-fear/art-and-fear-cover.jpg){: width="277" height="400" loading="lazy" decoding="async"}
 
 **Rating:** ⭐⭐⭐⭐⭐ (5 out of 5)
 
