@@ -3,6 +3,8 @@ title: "Bouncing Between Self-Employment and Other Employers"
 date: "2024-06-25T08:00:00.000Z"
 description: "Since 2011, Sadukie has bounced between self-employment and working for employers. Here are the reasons she makes each move and what her current setup looks like."
 tags: careers
+image: /assets/images/2024-bouncing-between-self-employment/bounce.png
+image_alt: "Bouncing Between Self-Employment and Other Employers: The only one responsible for my career is me! A ball bouncing in an arc between two paddles labeled Employer and Self-employed, under a tag reading 2011 to today"
 ---
 
  I was hanging out in the [Multithreaded Income podcast](https://podcast.multithreadedincome.com/)‘s Discord server, and a conversation about staying freelance versus working for “the man” an employer got me thinking. I have been bouncing around between working for myself and working for employers since 2011, after solely working for employers since the late 90s.

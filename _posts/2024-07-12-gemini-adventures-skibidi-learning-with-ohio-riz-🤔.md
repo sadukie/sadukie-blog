@@ -3,6 +3,8 @@ title: "Gemini Adventures: Skibidi Learning with Ohio Riz 🤔"
 date: "2024-07-12T08:00:00.000Z"
 description: "Sadukie asks Google Gemini to write a poem explaining Gen Alpha slang - skibidi, GYAT, riz, Ohio, and cap - to a Xennial. Did the LLM get it right?"
 tags: ai culture
+image: /assets/images/2024-gemini-skibidi/lingo-chat.png
+image_alt: "Gemini Adventures: Skibidi Learning with Ohio Riz. A chat asking to explain skibidi, GYAT, riz, Ohio, POGS and cap to a Xennial, a rhyming reply about bridging the lingo gap, and the kids answering Is this bussin'? with bet"
 ---
 
 I have to thank CodeMom for introducing me to Mr. Lindsay videos in understanding the ridiculous statements that my middle schooler may throw at me this year. (Yes, my oldest is a middle schooler this year!)

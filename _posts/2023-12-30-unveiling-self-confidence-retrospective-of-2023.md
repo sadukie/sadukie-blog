@@ -3,8 +3,8 @@ title: Unveiling Self-Confidence - Retrospective of 2023
 date: "2023-12-30T08:00:00.000Z"
 description: "Sadukie looks back at 2023 - a slow consulting pipeline, joining NimblePros, leaving a group that wasn't welcoming, and finding her self-confidence along the way."
 tags: careers community
-image: /assets/images/categories/community.jpg
-image_alt: "Colorful wooden meeple game pieces gathered in a loose circle"
+image: /assets/images/2023-unveiling-self-confidence/curtain-reveal.png
+image_alt: "Unveiling Self-Confidence, Retrospective of 2023: This was the year for me to grow in self-confidence. Red stage curtains drawn back to reveal the words Self-Confidence, 2023 in a warm spotlight"
 ---
 
 As we're getting ready to wind down this year and ring in 2024, I figured I'd reflect on this year's adventures.

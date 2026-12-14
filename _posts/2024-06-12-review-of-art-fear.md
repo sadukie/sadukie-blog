@@ -5,6 +5,8 @@ date: "2024-06-12T20:04:53.000Z"
 last_modified_at: "2024-06-18T20:07:36.000Z"
 description: "Sadukie's 5-star review of Art & Fear by David Bayles and Ted Orland - the book behind \"ship more pots\" - and why its advice on artmaking applies to writers and content creators too."
 tags: content-creation
+image: /assets/images/2024-art-fear/ship-more-pots.jpg
+image_alt: "Review of Art & Fear, a five-star book review: Ship more pots. The cover of Art & Fear by David Bayles and Ted Orland beside shelves full of clay pots, labeled quantity to quality"
 redirect_from:
   - /2024/06/12/review-of-art-fear/
 ---
