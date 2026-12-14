@@ -2,6 +2,7 @@
 title: "Bonding over Code - Sponsoring Coding Events"
 author: sadukie
 date: "2015-04-15T14:29:00.000Z"
+last_modified_at: "2026-12-14T03:00:00.000Z"
 description: "After helping with the International Space Apps Challenge in Cleveland, Sadukie explains why companies should sponsor coding events and the kinds of sponsorships out there."
 tags: community
 image: /assets/images/2015-bonding-over-code-sponsoring-coding-events/sponsor-banner.png

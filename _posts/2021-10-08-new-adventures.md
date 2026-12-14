@@ -2,6 +2,7 @@
 title: "On to new adventures!"
 author: sadukie
 date: "2021-10-08T12:43:00.000Z"
+last_modified_at: "2026-12-14T03:00:00.000Z"
 description: "Sadukie leaves a tech training company on good terms and heads back to consulting at Cleveland Tech Consulting, with more time for community work, learning, and family."
 tags: careers
 image: /assets/images/2021-new-adventures/signpost.png

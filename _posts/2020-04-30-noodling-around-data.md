@@ -2,6 +2,7 @@
 title: "Noodling Around with Data"
 author: sadukie
 date: "2020-04-30T20:10:00.000Z"
+last_modified_at: "2026-12-14T03:00:00.000Z"
 description: "Sadukie pokes around the Kaggle Ramen Ratings dataset with pandas and Seaborn to see what stories the data tells about brands, countries, star ratings, and ramen styles."
 tags: training
 image: /assets/images/2020-noodling-around-data/ramen-chart.png

@@ -2,6 +2,7 @@
 title: "Sadukie on World Arthritis Day"
 author: sadukie
 date: "2022-10-12T14:54:00.000Z"
+last_modified_at: "2026-12-14T03:00:00.000Z"
 description: "On World Arthritis Day, Sadukie shares her psoriatic arthritis and osteoarthritis story, because representation matters and arthritis isn't just an old person's disease."
 tags: life
 image: /assets/images/2022-sadukie-world-arthritis-day/fingerless-gloves.png

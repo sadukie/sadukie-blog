@@ -2,6 +2,7 @@
 title: "Business Lessons from the High Seas"
 author: sadukie
 date: "2025-09-19T13:10:00.000Z"
+last_modified_at: "2026-12-14T03:00:00.000Z"
 description: "For International Talk Like a Pirate Day, Sadukie draws business lessons from the high seas: risk assessment, supply chains, adaptability, and loyal crews."
 tags: careers
 image: /assets/images/2025-business-lessons-from-high-seas/pirate-ship.png

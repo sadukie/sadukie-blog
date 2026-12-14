@@ -2,6 +2,7 @@
 title: "The Power of the Lunch-n-Learn"
 author: sadukie
 date: "2015-04-08T13:24:00.000Z"
+last_modified_at: "2026-12-14T03:00:00.000Z"
 description: "Why lunch-n-learns are an affordable, relaxed way to keep a team learning: good topics, where to host them, who organizes them, and the benefits."
 tags: careers training
 image: /assets/images/2015-power-lunch-n-learn/lunch-and-slides.png

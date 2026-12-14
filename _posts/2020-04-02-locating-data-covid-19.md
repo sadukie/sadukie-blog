@@ -2,6 +2,7 @@
 title: "Locating Data for COVID-19"
 author: sadukie
 date: "2020-04-02T15:57:00.000Z"
+last_modified_at: "2026-12-14T03:00:00.000Z"
 description: "A short list of COVID-19 data sets and challenges from 2020, for anyone curious to see the data behind the spread of the virus."
 tags: community
 image: /assets/images/2020-locating-data-covid-19/data-magnifier.png

@@ -2,6 +2,7 @@
 title: "Using Data Personally and Teaching Others"
 author: sadukie
 date: "2020-10-12T14:00:00.000Z"
+last_modified_at: "2026-12-14T03:00:00.000Z"
 description: "Sadukie, a self-confessed data whisperer, tracks her own health data in a spreadsheet and graphs it, and talks about teaching others to tell stories with data."
 tags: life training
 image: /assets/images/2020-using-data-personally-teaching-others/data-whisperer.png

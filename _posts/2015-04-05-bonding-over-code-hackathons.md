@@ -2,6 +2,7 @@
 title: "Bonding over Code - Hackathons"
 author: sadukie
 date: "2015-04-05T02:14:00.000Z"
+last_modified_at: "2026-12-14T03:00:00.000Z"
 description: "Sadukie's 2015 guide to hackathons: what they are, who can join, what to bring, where to find them, and how to start one in your own company or community."
 tags: community
 image: /assets/images/2015-bonding-over-code-hackathons/sticky-notes.png

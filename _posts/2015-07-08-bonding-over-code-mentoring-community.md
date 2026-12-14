@@ -2,6 +2,7 @@
 title: "Bonding over Code - Mentoring in the Community"
 author: sadukie
 date: "2015-07-08T18:07:00.000Z"
+last_modified_at: "2026-12-14T03:00:00.000Z"
 description: "Sadukie on mentoring bootcamp apprentices: why she got into it, what her apprentices taught her (including laughing at her old college code), and where to get involved."
 tags: community careers
 image: /assets/images/2015-bonding-over-code-mentoring-community/old-code.png

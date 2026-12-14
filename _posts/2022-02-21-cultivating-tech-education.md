@@ -2,6 +2,7 @@
 title: "Cultivating Tech Education"
 author: sadukie
 date: "2022-02-21T02:33:00.000Z"
+last_modified_at: "2026-12-14T03:00:00.000Z"
 description: "Instructing and writing curriculum are different skill sets. Sadukie on giving tech educators time, coaching, and support, and respecting the path each person wants to take."
 tags: training careers
 image: /assets/images/2022-cultivating-tech-education/skill-tree.png

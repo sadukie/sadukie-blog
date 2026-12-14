@@ -2,6 +2,7 @@
 title: "So You Just Graduated a Coding Bootcamp..."
 author: sadukie
 date: "2020-05-06T18:00:00.000Z"
+last_modified_at: "2026-12-14T03:00:00.000Z"
 description: "Advice for new coding bootcamp grads: network (even virtually), do mock interviews, get resume reviews, use the cover letter, value your prior experience, and find #CodeNewbie."
 tags: careers
 image: /assets/images/2020-so-you-just-graduated-coding-bootcamp/grad-checklist.png
