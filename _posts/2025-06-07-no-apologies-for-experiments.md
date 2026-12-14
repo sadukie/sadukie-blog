@@ -3,8 +3,8 @@ title: No Apologies for Experiments
 date: "2025-06-07T08:00:00.000Z"
 description: "Learn why you shouldn't apologize when experiments fail. Discover how failure is a natural part of experimentation and how learning from it can drive progress."
 tags: careers
-image: /assets/images/no-apologies-for-experiments/for-science.png
-image_alt: "Penguins in lab coats and safety goggles running experiments at a lab bench full of test tubes"
+image: /assets/images/2025-no-apologies-for-experiments/lab-notebook.png
+image_alt: "No Apologies for Experiments: The only real failure is not learning from it. Lab notes reading Hypothesis, Expected +15%, Result: nope!, Learned: lots, beside a bubbling flask"
 ---
 
 Recently, a former apprentice of mine reached out with an apology. They'd joined a new team, embarked on an experiment, and the results weren't what they'd hoped for. "I'm so sorry it failed," they said. My immediate thought was, "Why are you apologizing?" And that got me thinking about the true nature of experiments and why we often misunderstand their purpose.

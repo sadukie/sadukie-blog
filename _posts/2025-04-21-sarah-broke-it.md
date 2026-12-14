@@ -3,6 +3,8 @@ title:  "Sarah Broke It"
 date: "2025-04-21T08:00:00.000Z"
 description: "Sadukie broke her WordPress blog trying to update it. Here's why that turned out to be a good thing and led her to a static site on GitHub Pages."
 tags: content-creation
+image: /assets/images/2025-sarah-broke-it/cracked-site.png
+image_alt: "Sarah Broke It: How did I manage that? Have you met me? A cracked browser window showing a critical error, with an arrow to a badge reading Hello, static site!"
 ---
 
 How did I manage that? Have you met me?

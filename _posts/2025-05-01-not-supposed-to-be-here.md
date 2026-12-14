@@ -3,8 +3,8 @@ title: Not Supposed to be Here Today
 date: "2025-05-01T08:00:00.000Z"
 description: "From stepping down at Stir Trek to new community roles that weren't the right fit - here's how I ended up attending Stir Trek 2025 after all."
 tags: conferences
-image: /assets/images/categories/community.jpg
-image_alt: "Colorful wooden meeple game pieces gathered in a loose circle"
+image: /assets/images/2025-not-supposed-to-be-here/stepping-down.png
+image_alt: "Not Supposed to be Here Today: The universe had other plans in mind. Steps labeled Volunteer lead, New con and Speaker shadow, each marked stepped down, beside a conference badge reading Hello, Attendee (for real this time)"
 ---
 
 As I prepare for Stir Trek 2025, Dante from the Kevin Smith films is in my head, saying ["I'm not even supposed to be here today"](https://www.youtube.com/watch?v=zD8K6P7Mq9g). So let's talk about this.

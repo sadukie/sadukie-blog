@@ -3,8 +3,8 @@ title: "The Unsung Heroes of Open Source: Why Transparency, Gratitude, and Susta
 date: "2025-06-08T08:00:00.000Z"
 description: "Why transparency, gratitude, and sustainable support matter for open source maintainers - and how a little appreciation can go a long way."
 tags: careers community
-image: /assets/images/unsung-heroes/superhero-campfire.png
-image_alt: "Three caped superheroes relaxing around a campfire"
+image: /assets/images/2025-the-unsung-heroes-of-open-source/thank-you-merge.png
+image_alt: "The Unsung Heroes of Open Source: A simple thank you can go a long way. A merged pull request with a Thank you for this! comment, in front of a superhero cape on a hanger"
 ---
 
 Behind every successful open-source project are dedicated maintainers who pour their time, expertise, and passion into building and sustaining these vital tools. Yet, the realities of open-source maintenance are often misunderstood, leading to friction and unrealistic expectations within the community. It's time to shine a light on what truly makes open-source thrive: **transparency**, **genuine gratitude**, and a **sustainable model** that recognizes the immense effort involved.

@@ -3,8 +3,8 @@ title: "Representation Matters"
 date: "2025-04-22T08:00:00.000Z"
 description: "A conference promoted only 1 woman among 10 speakers. Sadukie explains why representation matters and calls out conferences that get it right."
 tags: community careers
-image: /assets/images/categories/community.jpg
-image_alt: "Colorful wooden meeple game pieces gathered in a loose circle"
+image: /assets/images/2025-representation-matters/spotlight.png
+image_alt: "Representation Matters: It's about sending a signal: You belong here. A spotlight shining on a grid of twelve diverse speaker portraits"
 redirect_from:
   - /2025/04/22/repesentation-matters.html
 ---

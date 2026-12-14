@@ -3,8 +3,8 @@ title: "Running Open WebUI + Ollama in Portainer"
 date: "2025-06-15T08:00:00.000Z"
 description: "Want your own internal ChatGPT? Learn how I ran Open WebUI bundled with Ollama in Portainer to chat with large language models at home."
 tags: ai
-image: /assets/images/running-openwebui-and-ollama-in-portainer/llama-container.png
-image_alt: "A llama stepping out of an open shipping container into a mountain landscape"
+image: /assets/images/2025-running-openwebui-and-ollama-in-portainer/stack-terminal.png
+image_alt: "Running Open WebUI + Ollama in Portainer: Your own internal ChatGPT, one stack away. A terminal showing the docker run command for the open-webui:ollama image, with a chat bubble reading Hello from my GPU!"
 takeaways:
   - "The `ghcr.io/open-webui/open-webui:ollama` image bundles Open WebUI and Ollama, so one `docker run` command gets you a private, ChatGPT-style chat site."
   - "In Portainer, deploy the same setup as a **Stack** using the docker-compose equivalent. `runtime: nvidia` plus `NVIDIA_VISIBLE_DEVICES=all` stands in for `--gpus=all`."

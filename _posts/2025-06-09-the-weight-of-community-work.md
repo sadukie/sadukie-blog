@@ -3,8 +3,8 @@ title: "The Weight of Community Work"
 date: "2025-06-09T08:00:00.000Z"
 description: "Community leadership burnout: how dedication turns into dread, why stepping down feels like failure, and why passing the torch matters."
 tags: careers community
-image: /assets/images/weight-of-community/weight-of-the-world.png
-image_alt: "A statue of Atlas holding the globe on his shoulders"
+image: /assets/images/2025-the-weight-of-community-work/heavy-load.png
+image_alt: "The Weight of Community Work: A marathon, year after year, with no relief runners in sight. One person holding up a tall stack of crates labeled Events, Mediating conflicts, Answering questions, Keeping the lights on and Planning, between two dashed outlines of missing helpers"
 ---
 
 For over 15 years, many of us have poured our hearts and countless hours into building and nurturing this community. We've watched it grow, celebrated its successes, and weathered its storms. It's been a labor of love, a testament to the power of collective spirit. But lately, that love has started to feel like a heavy burden, and frankly, some of the long-time organizers are getting tired.

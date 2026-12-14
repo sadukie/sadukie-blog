@@ -3,8 +3,8 @@ title: "Vibe Coding a BINGO Caller"
 date: "2025-07-11T08:00:00.000Z"
 description: "What happens when the BINGO caller can't make it to the family reunion? We vibe code one with GitHub Copilot in VS Code! Here's how it went."
 tags: careers life
-image: /assets/images/vibe-coding-bingo/bingo-ladies.png
-image_alt: "Older women concentrating on their cards in a busy bingo hall"
+image: /assets/images/2025-vibe-coding-bingo/bingo-caller.png
+image_alt: "Vibe Coding a BINGO Caller: When the BINGO caller can't make it, code one! A BINGO card in lemon chiffon and dodger blue with called balls and a callout reading O-71!"
 ---
 
 July is a busy month for me - from birthdays and anniversaries to prepping for my family reunion. I come from a very large family, and we all get together once a year to see each other. There are hot dogs, horseshoes, the business meeting, egg toss, kids' games, crafting contests, and BINGO!

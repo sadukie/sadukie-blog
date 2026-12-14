@@ -3,8 +3,8 @@ title: "The Tumbling E Developer - Or a Grown Up T-Shaped Developer"
 date: "2025-07-01T08:00:00.000Z"
 description: "What happens when a T-shaped developer's career carries on? They become a Tumbling E Developer! Here's how my own career took that shape."
 tags: careers
-image: /assets/images/tumbling-e-developer/tumbling-e-oops.jpg
-image_alt: "Tumbling E facing downwards with the labels scripting, auth(N/Z) and user experience on its legs"
+image: /assets/images/2025-the-tumbling-e-developer/eye-chart.png
+image_alt: "The Tumbling E Developer: Or a grown-up T-shaped developer. An eye chart of tumbling Es, the largest pointing down with its legs labeled scripting, auth(N/Z) and UX"
 ---
 
 I'm in a Discord with a lot of friends that I've known for almost 20 years now. We're techies of all sorts. Some are job hunting, so we're talking about our careers, what we've done, and where we want to go.

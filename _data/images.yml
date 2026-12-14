@@ -61,9 +61,17 @@
 /assets/images/2024-art-fear/art-and-fear-cover.jpg:
   height: 400
   width: 277
+/assets/images/2025-a-week-of-mondays/all-mondays.png:
+  height: 630
+  thumb: /assets/images/2025-a-week-of-mondays/all-mondays-600w.jpg
+  width: 1200
 /assets/images/2025-business-lessons-from-high-seas/pirate-ship.png:
   height: 630
   thumb: /assets/images/2025-business-lessons-from-high-seas/pirate-ship-600w.jpg
+  width: 1200
+/assets/images/2025-choosing-not-to-support-technologies/resume-redacted.png:
+  height: 630
+  thumb: /assets/images/2025-choosing-not-to-support-technologies/resume-redacted-600w.jpg
   width: 1200
 /assets/images/2025-csadvent/add-gift-to-wishlist.png:
   height: 300
@@ -89,6 +97,14 @@
 /assets/images/2025-csadvent/stockings-by-a-fireplace.png:
   height: 320
   width: 320
+/assets/images/2025-eat-sleep-code-and-other-negative-culture-signs/caution-mantra.png:
+  height: 630
+  thumb: /assets/images/2025-eat-sleep-code-and-other-negative-culture-signs/caution-mantra-600w.jpg
+  width: 1200
+/assets/images/2025-getting-back-to-my-roots/html-roots.png:
+  height: 630
+  thumb: /assets/images/2025-getting-back-to-my-roots/html-roots-600w.jpg
+  width: 1200
 /assets/images/2025-in-review/cabin-campfire.jpg:
   height: 1200
   width: 903
@@ -104,6 +120,62 @@
 /assets/images/2025-in-review/sunflower-cake.jpg:
   height: 1200
   width: 903
+/assets/images/2025-lightning-talk-on-kindness/glimmer-of-hope.png:
+  height: 630
+  thumb: /assets/images/2025-lightning-talk-on-kindness/glimmer-of-hope-600w.jpg
+  width: 1200
+/assets/images/2025-no-apologies-for-experiments/lab-notebook.png:
+  height: 630
+  thumb: /assets/images/2025-no-apologies-for-experiments/lab-notebook-600w.jpg
+  width: 1200
+/assets/images/2025-not-supposed-to-be-here/stepping-down.png:
+  height: 630
+  thumb: /assets/images/2025-not-supposed-to-be-here/stepping-down-600w.jpg
+  width: 1200
+/assets/images/2025-password-change-sux/password-field.png:
+  height: 630
+  thumb: /assets/images/2025-password-change-sux/password-field-600w.jpg
+  width: 1200
+/assets/images/2025-representation-matters/spotlight.png:
+  height: 630
+  thumb: /assets/images/2025-representation-matters/spotlight-600w.jpg
+  width: 1200
+/assets/images/2025-running-openwebui-and-ollama-in-portainer/stack-terminal.png:
+  height: 630
+  thumb: /assets/images/2025-running-openwebui-and-ollama-in-portainer/stack-terminal-600w.jpg
+  width: 1200
+/assets/images/2025-sarah-broke-it/cracked-site.png:
+  height: 630
+  thumb: /assets/images/2025-sarah-broke-it/cracked-site-600w.jpg
+  width: 1200
+/assets/images/2025-stir-trek-2025-recap/session-notes.png:
+  height: 630
+  thumb: /assets/images/2025-stir-trek-2025-recap/session-notes-600w.jpg
+  width: 1200
+/assets/images/2025-the-tumbling-e-developer/eye-chart.png:
+  height: 630
+  thumb: /assets/images/2025-the-tumbling-e-developer/eye-chart-600w.jpg
+  width: 1200
+/assets/images/2025-the-unsung-heroes-of-open-source/thank-you-merge.png:
+  height: 630
+  thumb: /assets/images/2025-the-unsung-heroes-of-open-source/thank-you-merge-600w.jpg
+  width: 1200
+/assets/images/2025-the-weight-of-community-work/heavy-load.png:
+  height: 630
+  thumb: /assets/images/2025-the-weight-of-community-work/heavy-load-600w.jpg
+  width: 1200
+/assets/images/2025-vibe-coding-bingo/bingo-caller.png:
+  height: 630
+  thumb: /assets/images/2025-vibe-coding-bingo/bingo-caller-600w.jpg
+  width: 1200
+/assets/images/2025-why-engineers-need-more-than-one-road/many-roads.png:
+  height: 630
+  thumb: /assets/images/2025-why-engineers-need-more-than-one-road/many-roads-600w.jpg
+  width: 1200
+/assets/images/2025-why-i-do-both-written-content-and-videos/page-and-player.png:
+  height: 630
+  thumb: /assets/images/2025-why-i-do-both-written-content-and-videos/page-and-player-600w.jpg
+  width: 1200
 /assets/images/2026-beyond-the-prompt-recording/iceberg.png:
   height: 630
   thumb: /assets/images/2026-beyond-the-prompt-recording/iceberg-600w.jpg

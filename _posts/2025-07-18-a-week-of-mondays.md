@@ -3,8 +3,8 @@ title: A Week of Mondays
 date: "2025-07-18T08:00:00.000Z"
 description: "Not every week is sunshine and rainbows. Sadukie shares a hard week of worry for a friend detained by ICE, migraines, family struggles, and stubborn bugs."
 tags: life
-image: /assets/images/a-week-of-mondays/dumpster-fire.png
-image_alt: "A dumpster engulfed in flames against a black background"
+image: /assets/images/2025-a-week-of-mondays/all-mondays.png
+image_alt: "A Week of Mondays: It isn't all sunshine and rainbows here. A week of calendar pages that all say MON, each with an emoji for the day's troubles"
 ---
 
 This has been a week of Mondays.

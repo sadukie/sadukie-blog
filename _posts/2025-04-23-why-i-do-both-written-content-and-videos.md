@@ -3,8 +3,8 @@ title: Why I Do Both Written Content and Videos
 date: "2025-04-23T08:00:00.000Z"
 description: "Inspired by a question on a Twitch stream, I explain why I create both written content and videos. You might be surprised as to why!"
 tags: community training content-creation
-image: /assets/images/categories/community.jpg
-image_alt: "Colorful wooden meeple game pieces gathered in a loose circle"
+image: /assets/images/2025-why-i-do-both-written-content-and-videos/page-and-player.png
+image_alt: "Why I Do Both Written Content and Videos: I want to meet my learners where they are. A step-by-step written page beside a video player showing captions done nicely at 0.75x speed, with a CC badge"
 ---
 
 Yesterday, I was watching [Ted Young stream on Twitch](https://twitch.tv/jitterted). He streams on things like Java, Java Spring, and testing. He also is in the Domain-Driven Design community, which is how I found him.

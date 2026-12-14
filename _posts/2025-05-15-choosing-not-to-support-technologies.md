@@ -3,6 +3,8 @@ title: Choosing Not to Support Technologies
 date: "2025-05-15T08:00:00.000Z"
 description: "Learn when and why it's okay to choose not to support certain technologies in your career. Discover how to handle past experiences with unwanted tech on your resume."
 tags: careers
+image: /assets/images/2025-choosing-not-to-support-technologies/resume-redacted.png
+image_alt: "Choosing Not to Support Technologies: I'd just tell you to go away. A resume skills list with C#, Python and SQL checked off and FoxPro, Lotus Notes and That one API crossed out"
 ---
 Today's post is about choosing not to support technologies. There is no rule out there that says "Once you have used a technology, you must continue support it for (the org you moved on from/people who are using it similar to how you used it/others)."
 

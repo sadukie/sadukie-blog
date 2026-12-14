@@ -3,8 +3,8 @@ title: The Lightning Talk on Kindness
 date: "2025-07-24T08:00:00.000Z"
 description: "Sadukie planned a lightning talk on .NET Aspire but instead gave one on the power of kindness in a world of despair. Here's why, and how small acts of kindness help."
 tags: speaking culture
-image: /assets/images/lightning-talk-on-kindness/bee-kind.png
-image_alt: "A stained-glass style illustration of a bee on bright yellow sunflowers"
+image: /assets/images/2025-lightning-talk-on-kindness/glimmer-of-hope.png
+image_alt: "The Lightning Talk on Kindness: Be that little glimmer of hope. A lightning bolt above a lit candle glowing in the dark, surrounded by small hearts"
 ---
 
 We do internal trainings at work, and sometimes we do lightning talks. ⚡ These are 6-minute long talks on anything. They don't have to have slides or even visuals. Today, my teammates did some awesome tech lightning talks!

@@ -3,8 +3,8 @@ title: Stir Trek 2025 recap
 date: "2025-05-04T08:00:00.000Z"
 description: "From front-end technologies to .NET-related topics, these are some of the things Sadukie shares from Stir Trek 2025!"
 tags: conferences careers
-image: /assets/images/categories/community.jpg
-image_alt: "Colorful wooden meeple game pieces gathered in a loose circle"
+image: /assets/images/2025-stir-trek-2025-recap/session-notes.png
+image_alt: "Stir Trek 2025 Recap: This session really woke up my inner CSS/HTML geek. A card listing sessions on HTML and CSS, C#, Blazor, .NET Aspire and web components, with a rebeccapurple color swatch"
 ---
 
 **Note**: _Aspireify, mentioned in the Jeff Fritz section below, was once an active site run by Jeffrey Fritz. It no longer exists._

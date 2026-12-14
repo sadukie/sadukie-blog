@@ -3,8 +3,8 @@ title: "M365 Password Update Experience SUX"
 date: "2025-06-30T08:00:00.000Z"
 description: "Another Sadukie on User eXperience (SUX) post: an M365 password update on my phone during an arthritis flare-up, and how we can do better."
 tags: ux
-image: /assets/images/password-reset-experience/blurred-laptop.png
-image_alt: "A blurry close-up of a laptop screen showing a web browser"
+image: /assets/images/2025-password-change-sux/password-field.png
+image_alt: "M365 Password Update Experience SUX: There's a lot of hoping and praying as I go through this. A phone with masked password fields and no reveal button, a crossed-out eye icon, and a warped drunken letters CAPTCHA"
 ---
 
 Oh look... another Sadukie on User eXperience (SUX) post, and big surprise it's about Microsoft. 😩

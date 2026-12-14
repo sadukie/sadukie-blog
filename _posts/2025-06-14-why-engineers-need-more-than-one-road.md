@@ -3,8 +3,8 @@ title: Why Engineers Need More Than One Road
 date: "2025-06-14T08:00:00.000Z"
 description: "Discover why engineers should diversify their skills in today's economy. Learn about the T-shaped developer concept and the benefits of embracing a generalist mindset."
 tags: careers community
-image: /assets/images/engineering-paths/winding-path-in-forest.png
-image_alt: "A paved path winding through a sunlit forest"
+image: /assets/images/2025-why-engineers-need-more-than-one-road/many-roads.png
+image_alt: "Why Engineers Need More Than One Road: A little chaos can be a really good thing. A road branching to DevOps, Front-end, DBA, UX, 3D printing and Crimping cables"
 ---
 
 Let's be honest, the phrase "stay in your lane" has been tossed around a *lot* lately. It's often offered as advice, a comforting little nugget of wisdom suggesting you focus on your specific expertise and leave the rest to others. But in this economy, clinging to that advice might be one of the most dangerous things you can do.
