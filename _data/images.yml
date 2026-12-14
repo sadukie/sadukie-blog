@@ -278,9 +278,6 @@
   height: 630
   thumb: /assets/images/2026-yes-man/yes-man-600w.jpg
   width: 1200
-/assets/images/a-week-of-mondays/dumpster-fire.png:
-  height: 320
-  width: 320
 /assets/images/categories/ai.png:
   height: 320
   width: 320
@@ -301,9 +298,6 @@
 /assets/images/codemash-2026/shark-with-lights.jpg:
   height: 753
   width: 1000
-/assets/images/engineering-paths/winding-path-in-forest.png:
-  height: 320
-  width: 320
 /assets/images/goals-for-2026/goals-2026.png:
   height: 630
   thumb: /assets/images/goals-for-2026/goals-2026-600w.jpg
@@ -314,21 +308,12 @@
 /assets/images/letting-go-of-a-domain/coding-geekette-script-logo.png:
   height: 69
   width: 298
-/assets/images/lightning-talk-on-kindness/bee-kind.png:
-  height: 320
-  width: 320
 /assets/images/lightning-talk-on-kindness/despair-window.png:
-  height: 320
-  width: 320
-/assets/images/no-apologies-for-experiments/for-science.png:
   height: 320
   width: 320
 /assets/images/on-writing-a-book/laptop-for-writing.jpg:
   height: 512
   width: 512
-/assets/images/password-reset-experience/blurred-laptop.png:
-  height: 320
-  width: 320
 /assets/images/password-reset-experience/drunken-ai-captcha.png:
   height: 458
   width: 674
@@ -353,9 +338,6 @@
 /assets/images/picnic-personas/picnic-title.png:
   height: 630
   width: 1200
-/assets/images/running-openwebui-and-ollama-in-portainer/llama-container.png:
-  height: 320
-  width: 320
 /assets/images/running-openwebui-and-ollama-in-portainer/manage-models.png:
   height: 456
   width: 400
@@ -386,15 +368,6 @@
 /assets/images/tumbling-e-developer/tumbling-e.png:
   height: 106
   width: 103
-/assets/images/unsung-heroes/superhero-campfire.png:
-  height: 320
-  width: 320
 /assets/images/vibe-coding-bingo/bingo-caller-blazor.jpg:
   height: 514
   width: 1000
-/assets/images/vibe-coding-bingo/bingo-ladies.png:
-  height: 320
-  width: 320
-/assets/images/weight-of-community/weight-of-the-world.png:
-  height: 320
-  width: 320
