@@ -3,8 +3,8 @@ title: "CodeMash 2022 Recap - Sessions Day 2"
 date: "2022-01-20T08:00:00.000Z"
 description: "Sadukie's takeaways from day 2 of CodeMash 2022 sessions, from performance tuning Azure Cosmos DB to trying out data science."
 tags: conferences community
-image: /assets/images/categories/community.jpg
-image_alt: "Colorful wooden meeple game pieces gathered in a loose circle"
+image: /assets/images/2022-codemash-day-2/backpack-and-battery.png
+image_alt: "CodeMash 2022 Recap, Sessions Day 2: I learned a lot and feel a bit rejuvenated. A backpack with an LED display reading #CODEMASH above a nearly empty battery with sleepy Zs, captioned burnout is more than tired"
 takeaways:
   - "Azure Cosmos DB performance starts with the right partition key. Include it in your queries, use partial document updates, and tune your indexes."
   - "Machine learning covers many tasks, including regression, classification, clustering, anomaly detection, forecasting, and recommendations. You can start small with Azure tooling."

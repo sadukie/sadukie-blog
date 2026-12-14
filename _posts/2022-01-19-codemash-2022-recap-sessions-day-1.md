@@ -3,8 +3,8 @@ title: "CodeMash 2022 Recap - Sessions Day 1"
 date: "2022-01-19T08:00:00.000Z"
 description: "Sadukie's takeaways from day 1 of CodeMash 2022 sessions, including dark UX patterns and the four POUR principles of web accessibility."
 tags: conferences community
-image: /assets/images/categories/community.jpg
-image_alt: "Colorful wooden meeple game pieces gathered in a loose circle"
+image: /assets/images/2022-codemash-day-1/pour-and-dark-ux.png
+image_alt: "CodeMash 2022 Recap, Sessions Day 1: Accessibility is an EVERYONE issue. Four tiles for the POUR principles, Perceivable, Operable, Understandable and Robust, under a dark-pattern pop-up congratulating the 1,000,000th visitor with no close button"
 takeaways:
   - "Web accessibility rests on four principles, **POUR**: Perceivable, Operable, Understandable, and Robust. [WCAG level AA](https://www.w3.org/WAI/WCAG22/Understanding/conformance#levels) is the practical target."
   - "Don't reach for ARIA first. Use semantic HTML, keep `tabindex` to `0` or `-1`, and test with tools like [axe by Deque](https://www.deque.com/axe/devtools/)."

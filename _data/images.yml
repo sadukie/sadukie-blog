@@ -50,6 +50,18 @@
   height: 630
   thumb: /assets/images/2021-new-adventures/signpost-600w.jpg
   width: 1200
+/assets/images/2022-codemash-day-1/pour-and-dark-ux.png:
+  height: 630
+  thumb: /assets/images/2022-codemash-day-1/pour-and-dark-ux-600w.jpg
+  width: 1200
+/assets/images/2022-codemash-day-2/backpack-and-battery.png:
+  height: 630
+  thumb: /assets/images/2022-codemash-day-2/backpack-and-battery-600w.jpg
+  width: 1200
+/assets/images/2022-codemash-precompiler/feedback-bricks.png:
+  height: 630
+  thumb: /assets/images/2022-codemash-precompiler/feedback-bricks-600w.jpg
+  width: 1200
 /assets/images/2022-cultivating-tech-education/skill-tree.png:
   height: 630
   thumb: /assets/images/2022-cultivating-tech-education/skill-tree-600w.jpg
@@ -322,7 +334,6 @@
   width: 1200
 /assets/images/categories/community.jpg:
   height: 1024
-  thumb: /assets/images/categories/community-600w.jpg
   width: 1024
 /assets/images/codemash-2026/codemash-day-1.jpg:
   height: 630
