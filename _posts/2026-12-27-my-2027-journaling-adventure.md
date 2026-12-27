@@ -24,7 +24,7 @@ I have a reMarkable 2 and a reMarkable Paper Pro, so I wanted something that I c
 
 What I got back was a 365-page PDF - one page for each day of 2027, each with its own prompt. Page numbers match the day of the year, so February 1 is page 32.
 
-![The January 1, 2027 journal page, with the date, the theme "Where I Am Now", a prompt asking "Who are you today, on the first day of this year? Describe yourself without mentioning your job or your roles.", and blank ruled lines](/assets/images/2026-journaling-adventure/january-1-page.png){: width="704" height="937" loading="lazy" decoding="async"}
+![The January 1, 2027 journal page, with the date, the theme "Where I Am Now", a prompt asking "Who are you today, on the first day of this year? Describe yourself without mentioning your job or your roles.", and blank ruled lines](/assets/images/2026-journaling-adventure/january-1-page.png){: width="352" height="469" loading="lazy" decoding="async"}
 
 Once I mentioned that I use both devices, Claude made a second edition sized for the Paper Pro. The lines are medium-ruled on each screen, and the Paper Pro edition fits 25 lines on a page instead of 21. Claude also pointed out that I should pick one edition for the year, because what I write in one PDF won't show up in the other.
 
