@@ -18,7 +18,7 @@ But LinkedIn also lets you download your own analytics. If I can get my own numb
 
 ![Sarah "Sadukie" Dutkiewicz's 2026 LinkedIn Wrapped: 49.3k impressions, 324 new followers, 1,036 reactions, 149 comments, and an estimated $1.5k media value. Main topics: tech conferences and community 53%, jobs and hiring 19%, women in tech 10%, and AI 3%.](/assets/images/2026-linkedin-wrapped/linkedin-wrapped-2026.jpg){: width="1000" height="1250" loading="lazy" decoding="async"}
 
-Over half of the impressions on my top 50 posts came from tech conferences and community. If you know me, that's no surprise. My second most-viewed post was about being a woman in tech, and that one post accounted for 10% of those impressions all by itself.
+Over half of the impressions on my top 50 posts came from tech conferences and community. If you know me, that's no surprise. Of the posts that I wrote myself, the most viewed was about being a woman in tech, and that one post accounted for 10% of those impressions all by itself.
 
 ## Where the Numbers Came From
 
@@ -69,7 +69,7 @@ Do this before you make anything pretty. Compare the totals to what LinkedIn sho
 
 Once the numbers look right, try something like this:
 
-> Create a portrait "LinkedIn Wrapped" graphic, 1600 by 2000 pixels, using these numbers. Include my impressions by month, new followers, reactions, comments, main topics, and top two posts. Build it as an HTML page and render it to a PNG so that the text and numbers are exact. Use the headshot I've attached. Write alt text for it, too.
+> Create a portrait "LinkedIn Wrapped" graphic, 1600 by 2000 pixels, using these numbers. Include my impressions by month, new followers, reactions, comments, main topics, and the top two posts that I wrote myself: [your two posts]. Build it as an HTML page and render it to a PNG so that the text and numbers are exact. Use the headshot I've attached. Write alt text for it, too.
 
 I'd suggest the HTML route over an image generator, since image generators can garble text and numbers. If your agent can't render a PNG, open the HTML page in your browser and take a screenshot.
 
@@ -86,6 +86,7 @@ A few things to know about mine:
 - **Media value is an estimate.** LinkedIn doesn't give you this number. Mine assumes $30 per 1,000 impressions. At $10, it would be about $500. At $50, it would be about $2,500. Nobody is handing me a check either way. 😂
 - **Topics are approximate.** The export has links to posts, not the text. Claude sorted mine by the hashtags and opening words in those links. For better groupings, give your agent the text of your posts.
 - **Top posts stop at 50.** My topic percentages are for those posts, not for everything I shared.
+- **Shares count, too.** The top posts list doesn't say which posts are your own and which are shares of someone else's. My most-viewed post turned out to be a share, so I had Claude feature my own posts instead. My totals and topics still include shares.
 - **Watch the dates.** My export ran from December 30, 2025 through December 29, 2026. Claude filtered the daily numbers down to 2026, but totals like reactions, comments, and members reached cover the whole range.
 - **Some comparisons need other people's data.** The example I started from had stats like how a person's posts compare to other creators. My export only knows about me, so I left those out.
 
