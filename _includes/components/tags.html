@@ -1,11 +1,28 @@
+{%- comment -%}
+  Tag cloud: each tag is sized by its post count as a share of the most-used
+  tag's count (levels 1-5, styled by .tag-cloud in style.scss).
+{%- endcomment -%}
 {%- assign tag_pages = site.pages | where: "layout", "tag" | sort: "title" -%}
-<details class="tag-index">
+{%- assign max_count = 1 -%}
+{%- for tag_page in tag_pages -%}
+  {%- assign count = site.tags[tag_page.tag].size | default: 0 -%}
+  {%- if count > max_count -%}{%- assign max_count = count -%}{%- endif -%}
+{%- endfor -%}
+<details class="tag-index" open>
   <summary>Tags</summary>
-  <ul class="tag-index-list">
+  <ul class="tag-cloud">
     {%- for tag_page in tag_pages %}
     {%- assign count = site.tags[tag_page.tag].size | default: 0 %}
     {%- if count > 0 %}
-    <li><a href="{{ tag_page.url | relative_url }}">{{ tag_page.title }}</a> ({{ count }})</li>
+    {%- assign share = count | times: 100 | divided_by: max_count %}
+    {%- if share >= 60 %}{% assign level = 5 %}
+    {%- elsif share >= 30 %}{% assign level = 4 %}
+    {%- elsif share >= 18 %}{% assign level = 3 %}
+    {%- elsif share >= 9 %}{% assign level = 2 %}
+    {%- else %}{% assign level = 1 %}
+    {%- endif %}
+    {%- capture count_label %}{{ count }} {% if count == 1 %}post{% else %}posts{% endif %}{% endcapture %}
+    <li><a class="tag-level-{{ level }}" href="{{ tag_page.url | relative_url }}" title="{{ count_label }}">{{ tag_page.title }}<span class="tag-count"> ({{ count_label }})</span></a></li>
     {%- endif %}
     {%- endfor %}
   </ul>

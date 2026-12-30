@@ -645,7 +645,7 @@ aside#sidebar a {
 /* Tag landing pages, tag index, and related posts */
 .tag-list,
 .tag-post-list,
-.tag-index-list {
+.tag-cloud {
     list-style: none;
     padding-left: 0;
 }
@@ -666,8 +666,34 @@ aside#sidebar a {
     margin-top: 0.25em;
 }
 
-.tag-index-list li {
-    margin-bottom: 0.35em;
+// Sidebar tag cloud: tags.html picks the level from each tag's post count.
+.tag-cloud {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 2px 14px;
+    margin: 0 0 1em;
+}
+
+.tag-cloud li {
+    margin: 0;
+    text-align: center;
+}
+
+.tag-cloud li::before {
+    content: none;
+}
+
+// The size difference is visual only, so the count stays in the link text for
+// screen readers.
+.tag-cloud .tag-count {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
 }
 
 // Touch targets: links in lists and tag rows get at least 24px of height
@@ -680,6 +706,19 @@ aside#sidebar .tag-index > p a,
     min-height: 24px;
     padding: 4px 0;
     line-height: 16px;
+}
+
+aside#sidebar .tag-cloud a {
+    position: relative;
+    line-height: 1.2;
+}
+
+$tag-sizes: (1: 0.875rem, 2: 1rem, 3: 1.2rem, 4: 1.35rem, 5: 1.6rem);
+
+@each $level, $size in $tag-sizes {
+    aside#sidebar .tag-cloud .tag-level-#{$level} {
+        font-size: $size;
+    }
 }
 
 .author-bio {
