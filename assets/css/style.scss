@@ -522,6 +522,11 @@ aside#sidebar a {
 }
 
 @media screen and (max-width: 900px) {
+    aside#sidebar .tag-cloud {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
     #content-wrapper .inner {
         grid-template-columns: minmax(0, 1fr);
         grid-template-areas:
@@ -666,6 +671,9 @@ aside#sidebar a {
     margin-top: 0.25em;
 }
 
+$cloud: #e3f2fd;
+$puff: radial-gradient(closest-side, $cloud calc(100% - 1px), transparent);
+
 // Sidebar tag cloud: tags.html picks the level from each tag's post count.
 .tag-cloud {
     display: flex;
@@ -673,7 +681,41 @@ aside#sidebar a {
     align-items: center;
     justify-content: center;
     gap: 2px 14px;
-    margin: 0 0 1em;
+    // The cloud: a rounded body here, with puffs along the top and bottom below.
+    // It bleeds 12px past the sidebar so the tags keep their full width.
+    position: relative;
+    isolation: isolate;
+    max-width: 27rem;
+    margin: 56px -12px 44px;
+    padding: 12px;
+    background: $cloud;
+    border-radius: 44px;
+}
+
+.tag-cloud::before,
+.tag-cloud::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    left: 0;
+    right: 0;
+    background-repeat: no-repeat;
+}
+
+.tag-cloud::before {
+    top: -36px;
+    height: 88px;
+    background-image: $puff, $puff, $puff;
+    background-size: 42% 64px, 50% 88px, 36% 58px;
+    background-position: 5% 20px, 52% 0, 97% 24px;
+}
+
+.tag-cloud::after {
+    bottom: -24px;
+    height: 64px;
+    background-image: $puff, $puff, $puff;
+    background-size: 38% 52px, 44% 64px, 38% 50px;
+    background-position: 6% 4px, 46% 0, 95% 2px;
 }
 
 .tag-cloud li {
@@ -725,7 +767,7 @@ $tag-levels: (1: 0.875rem 400, 2: 1rem 400, 3: 1.15rem 600, 4: 1.3rem 600, 5: 1.
 }
 
 // Colors from the sunflower banner, for variety only (they carry no meaning).
-// All pass WCAG AA (4.5:1) on white.
+// All pass WCAG AA (4.5:1) on the cloud's pale blue.
 $tag-colors: $text-blue, #8a5300, #3a6b1f, #483d8b, #0b6b75;
 
 @for $i from 1 through length($tag-colors) {
