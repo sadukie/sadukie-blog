@@ -713,11 +713,24 @@ aside#sidebar .tag-cloud a {
     line-height: 1.2;
 }
 
-$tag-sizes: (1: 0.875rem, 2: 1rem, 3: 1.2rem, 4: 1.35rem, 5: 1.6rem);
+// Level: size and weight. Bold text runs wider, so check that the longest
+// level 5 tag still fits the 200px sidebar on one line before raising these.
+$tag-levels: (1: 0.875rem 400, 2: 1rem 400, 3: 1.15rem 600, 4: 1.3rem 600, 5: 1.45rem 700);
 
-@each $level, $size in $tag-sizes {
+@each $level, $style in $tag-levels {
     aside#sidebar .tag-cloud .tag-level-#{$level} {
-        font-size: $size;
+        font-size: nth($style, 1);
+        font-weight: nth($style, 2);
+    }
+}
+
+// Colors from the sunflower banner, for variety only (they carry no meaning).
+// All pass WCAG AA (4.5:1) on white.
+$tag-colors: $text-blue, #8a5300, #3a6b1f, #483d8b, #0b6b75;
+
+@for $i from 1 through length($tag-colors) {
+    aside#sidebar .tag-cloud li:nth-child(#{length($tag-colors)}n + #{$i}) a {
+        color: nth($tag-colors, $i);
     }
 }
 
